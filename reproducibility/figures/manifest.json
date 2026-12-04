@@ -1,0 +1,112 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "enumeration_counts": [
+    [
+      6,
+      30,
+      7
+    ],
+    [
+      9,
+      476,
+      8
+    ],
+    [
+      12,
+      8045,
+      33
+    ],
+    [
+      14,
+      51033,
+      42
+    ],
+    [
+      16,
+      312455,
+      47
+    ]
+  ],
+  "figures": [
+    {
+      "figure": "composition_entropy",
+      "kind": "exact enumeration and analytical rate",
+      "data_rows": 10,
+      "data": "data/composition_entropy.csv"
+    },
+    {
+      "figure": "third_law",
+      "kind": "exact enumeration, floating-point Gibbs sums",
+      "data_rows": 300,
+      "data": "data/third_law.csv"
+    },
+    {
+      "figure": "centered_deletion",
+      "kind": "exact arithmetic example with log budgets",
+      "data_rows": 16,
+      "data": "data/centered_deletion.csv"
+    },
+    {
+      "figure": "denominator_buckets",
+      "kind": "exact enumeration and proved finite bound",
+      "data_rows": 16,
+      "data": "data/denominator_buckets.csv"
+    },
+    {
+      "figure": "phase_diagram",
+      "kind": "analytical",
+      "data_rows": 400,
+      "data": "data/phase_diagram.csv"
+    },
+    {
+      "figure": "pressure",
+      "kind": "exact enumeration, floating-point log-sum-exp",
+      "data_rows": 1005,
+      "data": "data/pressure.csv"
+    },
+    {
+      "figure": "balanced_histogram",
+      "kind": "exact finite ensemble; no sampling",
+      "data_rows": 96,
+      "data": "data/balanced_histogram.csv"
+    },
+    {
+      "figure": "crossover",
+      "kind": "exact finite ensemble and analytical two-point limit",
+      "data_rows": 644,
+      "data": "data/crossover.csv"
+    },
+    {
+      "figure": "susceptibility",
+      "kind": "exact finite ensemble and analytical two-point limit",
+      "data_rows": 644,
+      "data": "data/susceptibility.csv"
+    },
+    {
+      "figure": "joint_coexistence",
+      "kind": "exact finite joint ensemble",
+      "data_rows": 250,
+      "data": "data/joint_coexistence.csv"
+    },
+    {
+      "figure": "guarded_work",
+      "kind": "exact finite guarded ensemble, floating-point weights",
+      "data_rows": 121,
+      "data": "data/guarded_work.csv"
+    },
+    {
+      "figure": "critical_work",
+      "kind": "analytical",
+      "data_rows": 241,
+      "data": "data/critical_work.csv"
+    },
+    {
+      "figure": "modular_returns",
+      "kind": "exact modular arithmetic example",
+      "data_rows": 441,
+      "data": "data/modular_returns.csv"
+    }
+  ]
+}

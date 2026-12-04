@@ -1,0 +1,724 @@
+[
+  {
+    "result": "prop:semigroup",
+    "scope": "Formal counterparts: concrete translation composition and associative block product.",
+    "declarations": [
+      {
+        "module": "GeneralG01AffineWords",
+        "named_declaration": "CollatzFormal.GeneralG01.translation_append",
+        "source_sha256": "430dca9c78085cd95c5e9a2d5e2056583989e4a4268848f3a40fc2f240a23398"
+      },
+      {
+        "module": "GeneralG96ArithmeticBlockSemigroup",
+        "named_declaration": "CollatzFormal.GeneralG96.compose_assoc",
+        "source_sha256": "57a287e983583b524c85fa088d4989a1a970c1ad56df36a5cb1252a804041aca"
+      },
+      {
+        "module": "GeneralG96ArithmeticBlockSemigroup",
+        "named_declaration": "CollatzFormal.GeneralG96.word_append",
+        "source_sha256": "57a287e983583b524c85fa088d4989a1a970c1ad56df36a5cb1252a804041aca"
+      }
+    ]
+  },
+  {
+    "result": "prop:cylinder",
+    "scope": "Formal counterparts: exact cylinder class, affine trace and guarded precision; the displayed pullback formula specializes these identities.",
+    "declarations": [
+      {
+        "module": "GeneralG12ExactCylinders",
+        "named_declaration": "CollatzFormal.GeneralG12.exact_cylinder",
+        "source_sha256": "23dd77954f4cdfadb3aa1b5ed29660bdabcd88a1b28fec1807926dca2be07815"
+      },
+      {
+        "module": "GeneralG97ExactIntegerTrace",
+        "named_declaration": "CollatzFormal.GeneralG97.trace_affine",
+        "source_sha256": "c52b912bd3dac634d19a26cef7843d2ebd1193c896e4c4e0b6f1d17aa78cf01b"
+      },
+      {
+        "module": "GeneralG100GuardedResidueRG",
+        "named_declaration": "CollatzFormal.GeneralG100.guarded_exact",
+        "source_sha256": "a15b823078a8419d3e9a2c45de739763502d526741ee78f0da8a92165452c52c"
+      },
+      {
+        "module": "GeneralG100GuardedResidueRG",
+        "named_declaration": "CollatzFormal.GeneralG100.precision_consumption",
+        "source_sha256": "a15b823078a8419d3e9a2c45de739763502d526741ee78f0da8a92165452c52c"
+      }
+    ]
+  },
+  {
+    "result": "lem:inject",
+    "scope": "Formal counterpart: fixed-length, fixed-total injectivity for positive valuation words.",
+    "declarations": [
+      {
+        "module": "GeneralG07TranslationInjective",
+        "named_declaration": "CollatzFormal.GeneralG07.translation_injective_fixed_total",
+        "source_sha256": "857b65c80345b8733a40d07f11d25be3764b906a83d9292973ea4147f1bb5512"
+      }
+    ]
+  },
+  {
+    "result": "prop:zeroth",
+    "scope": "Analytical proof; the finite Gibbs variational ingredients are related to the scalar entropy inequality.",
+    "declarations": [
+      {
+        "module": "GeneralG152FiniteRelativeEntropy",
+        "named_declaration": "CollatzFormal.GeneralG152.scalar_gibbs",
+        "source_sha256": "35f04ff404d81cedf71911a19d662f564a68a8e95427492e19d1d6af1291cf23"
+      }
+    ]
+  },
+  {
+    "result": "prop:firstlaw",
+    "scope": "Formal components: finite energy balance, field work, and Gibbs differentiation; the canonical differential and Maxwell relation are derived above.",
+    "declarations": [
+      {
+        "module": "GeneralG145EnergyBalance",
+        "named_declaration": "CollatzFormal.GeneralG145.energy_balance",
+        "source_sha256": "b28ab32aae867b4b77a3cf4876bc341a0e9ec77b65f9587101f39c610c4f5175"
+      },
+      {
+        "module": "GeneralG145EnergyBalance",
+        "named_declaration": "CollatzFormal.GeneralG145.field_work",
+        "source_sha256": "b28ab32aae867b4b77a3cf4876bc341a0e9ec77b65f9587101f39c610c4f5175"
+      },
+      {
+        "module": "GeneralG105FiniteGibbsCalculus",
+        "named_declaration": "CollatzFormal.GeneralG105.fluctuation_response",
+        "source_sha256": "59c6db5a8ca8ca33faf89aa335d77909231f7613fc778bb0b571ef4633b273db"
+      },
+      {
+        "module": "GeneralG105FiniteGibbsCalculus",
+        "named_declaration": "CollatzFormal.GeneralG105.log_partition_response",
+        "source_sha256": "59c6db5a8ca8ca33faf89aa335d77909231f7613fc778bb0b571ef4633b273db"
+      },
+      {
+        "module": "GeneralG106Susceptibility",
+        "named_declaration": "CollatzFormal.GeneralG106.susceptibility",
+        "source_sha256": "037832c819501d91ff2e259c7ac3516ec12db8339db6cc0606f01114cf0780c0"
+      }
+    ]
+  },
+  {
+    "result": "prop:secondlaw",
+    "scope": "Formal components: relative entropy nonnegativity and the free-energy identity for strictly positive finite laws. The proof above includes zero weights, Markov contraction and the conditional decomposition.",
+    "declarations": [
+      {
+        "module": "GeneralG152FiniteRelativeEntropy",
+        "named_declaration": "CollatzFormal.GeneralG152.relativeEntropy_nonneg",
+        "source_sha256": "35f04ff404d81cedf71911a19d662f564a68a8e95427492e19d1d6af1291cf23"
+      },
+      {
+        "module": "GeneralG152FiniteRelativeEntropy",
+        "named_declaration": "CollatzFormal.GeneralG152.free_energy_excess",
+        "source_sha256": "35f04ff404d81cedf71911a19d662f564a68a8e95427492e19d1d6af1291cf23"
+      }
+    ]
+  },
+  {
+    "result": "thm:thirdlaw",
+    "scope": "Formal components: ground-state energy bounds and energy-density estimate. The uniform entropy limit is obtained by the geometric entropy bound above.",
+    "declarations": [
+      {
+        "module": "GeneralG145EnergyBalance",
+        "named_declaration": "CollatzFormal.GeneralG145.ground_bound",
+        "source_sha256": "b28ab32aae867b4b77a3cf4876bc341a0e9ec77b65f9587101f39c610c4f5175"
+      },
+      {
+        "module": "GeneralG145EnergyBalance",
+        "named_declaration": "CollatzFormal.GeneralG145.ground_unique_energy",
+        "source_sha256": "b28ab32aae867b4b77a3cf4876bc341a0e9ec77b65f9587101f39c610c4f5175"
+      },
+      {
+        "module": "GeneralG154ResolvedFluctuation",
+        "named_declaration": "CollatzFormal.GeneralG154.ground_energy_density",
+        "source_sha256": "6e09ca6aff8225a6d3145ee320f57b17a1c55cb3a8c2b472495098daee077f0b"
+      }
+    ]
+  },
+  {
+    "result": "lem:gap",
+    "scope": "Formal counterpart for the gap estimate conditional on a logarithmic lower bound: the hypothesis is supplied analytically by Matveev in the proof above.",
+    "declarations": [
+      {
+        "module": "GeneralG67UniformGapLoss",
+        "named_declaration": "CollatzFormal.GeneralG67.gapLoss_subextensive",
+        "source_sha256": "579db6b31ade9c00ab53f808e80e2a5c0dde2dd268a08d102c8d3dfbcef3acdd"
+      },
+      {
+        "module": "GeneralG80SurvivorGapBudget",
+        "named_declaration": "CollatzFormal.GeneralG80.gap_budget_of_log_bound",
+        "source_sha256": "c010065fb4d35020fd0dd58f32b6e9d394b80113d8a2ec9b4c36cf4b3ad75670"
+      }
+    ]
+  },
+  {
+    "result": "lem:cyclicD",
+    "scope": "Formal counterpart: concrete denominator rotation; its proof uses the cancellation invariance.",
+    "declarations": [
+      {
+        "module": "GeneralG44ActualGcdBuckets",
+        "named_declaration": "CollatzFormal.GeneralG44.actual_denominator_rotation",
+        "source_sha256": "0d7be08da5ca5613bc56a6c3027b451d96462e6c48355da0c7bfbb607729a472"
+      }
+    ]
+  },
+  {
+    "result": "thm:sector",
+    "scope": "Formal counterpart: integrated divisor counting with polynomial prefactor $r(r+1)^2(K+1)^2$ and the same exponential rate. The centered proof above yields the displayed prefactor.",
+    "declarations": [
+      {
+        "module": "GeneralG42IntegratedDeletion",
+        "named_declaration": "CollatzFormal.GeneralG42.integrated_per_divisor",
+        "source_sha256": "7211514bf6f54b8ba1eeeb29eb876d49810847a0be4d5c55e963380c77025353"
+      },
+      {
+        "module": "GeneralG43ConcreteDivisorCount",
+        "named_declaration": "CollatzFormal.GeneralG43.actual_per_divisor_polynomial",
+        "source_sha256": "19c099e635b1101f25e2f701f33820b048e42ef45dc006272ab08cbc1c55b170"
+      },
+      {
+        "module": "GeneralG44ActualGcdBuckets",
+        "named_declaration": "CollatzFormal.GeneralG44.actual_bucket_bound",
+        "source_sha256": "0d7be08da5ca5613bc56a6c3027b451d96462e6c48355da0c7bfbb607729a472"
+      },
+      {
+        "module": "GeneralG87SurvivorCoexistenceMargin",
+        "named_declaration": "CollatzFormal.GeneralG87.survivor_entropy_deletion_eq",
+        "source_sha256": "a0de617141736595a65f35ae5bfc36ac9e547cf31e89cd90332498db11b4c512"
+      }
+    ]
+  },
+  {
+    "result": "thm:pressure",
+    "scope": "Formal counterpart: survivor pressure limit for $\\beta>0$, $t<\\beta$, with explicit logarithmic-gap input supplied by Lemma~\\ref{lem:gap}; the positive-field theorem has an independent proof.",
+    "declarations": [
+      {
+        "module": "GeneralG79SurvivorPressureLimit",
+        "named_declaration": "CollatzFormal.GeneralG79.survivor_pressure_limit",
+        "source_sha256": "fb2f4222e0d8229f9401e4e8fdd9ebea4ab0bcb351a950e6d50036f9cdc493e7"
+      },
+      {
+        "module": "GeneralG79SurvivorPressureLimit",
+        "named_declaration": "CollatzFormal.GeneralG79.survivor_positive_pressure_limit",
+        "source_sha256": "fb2f4222e0d8229f9401e4e8fdd9ebea4ab0bcb351a950e6d50036f9cdc493e7"
+      },
+      {
+        "module": "GeneralG80SurvivorGapBudget",
+        "named_declaration": "CollatzFormal.GeneralG80.survivor_pressure_limit_of_log_bound",
+        "source_sha256": "c010065fb4d35020fd0dd58f32b6e9d394b80113d8a2ec9b4c36cf4b3ad75670"
+      }
+    ]
+  },
+  {
+    "result": "thm:balanced",
+    "scope": "Formal components: intermediate suppression and balanced finite-horizon fields under the gap budget, and uniqueness. The weak limit is assembled in the proof above.",
+    "declarations": [
+      {
+        "module": "GeneralG90SurvivorCoexistenceSuppression",
+        "named_declaration": "CollatzFormal.GeneralG90.actual_coexistence_suppression",
+        "source_sha256": "d89f98d032600b27e692697e1f2a5b931f02c4212691f2b1a8221368ba9a4c88"
+      },
+      {
+        "module": "GeneralG94SurvivorMovingCoexistence",
+        "named_declaration": "CollatzFormal.GeneralG94.actual_balanced_coexistence",
+        "source_sha256": "00f27165cd82c091fac60aa2690b4d5bf201b510d4473ff081da06fdb5f536b1"
+      },
+      {
+        "module": "GeneralG95PhaseTilt",
+        "named_declaration": "CollatzFormal.GeneralG95.balanced_unique",
+        "source_sha256": "4741dbae69229a76fcd879f0af558dbd0a98a59fc93d0b46786dcc6b8f5170e7"
+      }
+    ]
+  },
+  {
+    "result": "cor:logistic",
+    "scope": "Formal components: finite tilt bounds and two-point moments; the weak-convergence argument yields the stated limit.",
+    "declarations": [
+      {
+        "module": "GeneralG95PhaseTilt",
+        "named_declaration": "CollatzFormal.GeneralG95.restricted_tilt",
+        "source_sha256": "4741dbae69229a76fcd879f0af558dbd0a98a59fc93d0b46786dcc6b8f5170e7"
+      },
+      {
+        "module": "GeneralG108TwoPhaseScaling",
+        "named_declaration": "CollatzFormal.GeneralG108.weighted_approximation",
+        "source_sha256": "dc6500094ec78b703a91e49ac694a670ad2df595d398374e5e73d44ecc123cd6"
+      },
+      {
+        "module": "GeneralG108TwoPhaseScaling",
+        "named_declaration": "CollatzFormal.GeneralG108.balanced_two_point_variance",
+        "source_sha256": "dc6500094ec78b703a91e49ac694a670ad2df595d398374e5e73d44ecc123cd6"
+      },
+      {
+        "module": "GeneralG114CriticalCumulants",
+        "named_declaration": "CollatzFormal.GeneralG114.balanced_tilt_weight",
+        "source_sha256": "cbe9cdbe214183bce17f2243256a3b55da5c83e5a0ededd7fdcf744737c052d4"
+      }
+    ]
+  },
+  {
+    "result": "prop:kl",
+    "scope": "Formal components: conditional potential curvature and range bounds. The integrated relative-entropy and total-variation estimates follow analytically above.",
+    "declarations": [
+      {
+        "module": "GeneralG110ConditionalPotential",
+        "named_declaration": "CollatzFormal.GeneralG110.cell_potential_curvature",
+        "source_sha256": "c56cb2f0ca768505bfddb489dd339fe759ae6858c6f419ecede04ecc36b0f879"
+      },
+      {
+        "module": "GeneralG111MergerError",
+        "named_declaration": "CollatzFormal.GeneralG111.cell_curvature_range",
+        "source_sha256": "5fb5c9ec9f0255d52b25d13d2ced246feb9a70f79c495c62802a8e2498d8585c"
+      },
+      {
+        "module": "GeneralG111MergerError",
+        "named_declaration": "CollatzFormal.GeneralG111.log_potential_increment",
+        "source_sha256": "5fb5c9ec9f0255d52b25d13d2ced246feb9a70f79c495c62802a8e2498d8585c"
+      }
+    ]
+  },
+  {
+    "result": "prop:gibbsness",
+    "scope": "Analytical proof: explicit stationary circulation and entropy production.",
+    "declarations": []
+  },
+  {
+    "result": "thm:protocol",
+    "scope": "Formal components: actual survivor quench, arbitrary-length invariant-weight induction and one-step adjoint algebra. The path likelihood and dissipation identity are assembled above.",
+    "declarations": [
+      {
+        "module": "GeneralG146JarzynskiQuench",
+        "named_declaration": "CollatzFormal.GeneralG146.actual_survivor_quench",
+        "source_sha256": "0d64fbdc981bed88d4adb4860709df60d047391e315f73ff85d84b2ac2dae0d0"
+      },
+      {
+        "module": "GeneralG153ProtocolInduction",
+        "named_declaration": "CollatzFormal.GeneralG153.full_protocol_partition",
+        "source_sha256": "6d53342174f9b0b8e62c1ce88ece982b5a6b4a71a35c873eaaddc5cab893ca7f"
+      },
+      {
+        "module": "GeneralG148ReverseKernel",
+        "named_declaration": "CollatzFormal.GeneralG148.adjoint_normalized",
+        "source_sha256": "85ac9b048015e102cae56ba10a556e0b4dac3386bc0bb1642ae3934c731b9d56"
+      },
+      {
+        "module": "GeneralG148ReverseKernel",
+        "named_declaration": "CollatzFormal.GeneralG148.crooks_one_step_crossmul",
+        "source_sha256": "85ac9b048015e102cae56ba10a556e0b4dac3386bc0bb1642ae3934c731b9d56"
+      }
+    ]
+  },
+  {
+    "result": "prop:dynamicfdt",
+    "scope": "Formal component: response telescoping. The differentiable stationarity identity and causal response are derived above.",
+    "declarations": [
+      {
+        "module": "GeneralG154ResolvedFluctuation",
+        "named_declaration": "CollatzFormal.GeneralG154.response_telescopes",
+        "source_sha256": "6e09ca6aff8225a6d3145ee320f57b17a1c55cb3a8c2b472495098daee077f0b"
+      }
+    ]
+  },
+  {
+    "result": "thm:hardwork",
+    "scope": "Formal components: guarded forward and reverse sums and compatibility mass. The logarithmic free-energy decomposition is derived above.",
+    "declarations": [
+      {
+        "module": "GeneralG147GuardedWork",
+        "named_declaration": "CollatzFormal.GeneralG147.forward_guarded",
+        "source_sha256": "4f45ad6c2169168275f89617d0ddc0d3c399354f7ebb44daf5918f8e0020eb6a"
+      },
+      {
+        "module": "GeneralG147GuardedWork",
+        "named_declaration": "CollatzFormal.GeneralG147.reverse_guarded",
+        "source_sha256": "4f45ad6c2169168275f89617d0ddc0d3c399354f7ebb44daf5918f8e0020eb6a"
+      },
+      {
+        "module": "GeneralG147GuardedWork",
+        "named_declaration": "CollatzFormal.GeneralG147.compatibility_mass_le_one",
+        "source_sha256": "4f45ad6c2169168275f89617d0ddc0d3c399354f7ebb44daf5918f8e0020eb6a"
+      }
+    ]
+  },
+  {
+    "result": "thm:pair",
+    "scope": "Formal components: common divisor difference and denominator product bounds with explicit coprimality premises.",
+    "declarations": [
+      {
+        "module": "GeneralG116DenominatorProduct",
+        "named_declaration": "CollatzFormal.GeneralG116.common_divisor_difference",
+        "source_sha256": "9dd32853d30b6b848fe93291a8497db5411422e24871ea69ba3336b161f91d6c"
+      },
+      {
+        "module": "GeneralG116DenominatorProduct",
+        "named_declaration": "CollatzFormal.GeneralG116.denominator_product",
+        "source_sha256": "9dd32853d30b6b848fe93291a8497db5411422e24871ea69ba3336b161f91d6c"
+      },
+      {
+        "module": "GeneralG116DenominatorProduct",
+        "named_declaration": "CollatzFormal.GeneralG116.actual_denominator_product",
+        "source_sha256": "9dd32853d30b6b848fe93291a8497db5411422e24871ea69ba3336b161f91d6c"
+      }
+    ]
+  },
+  {
+    "result": "thm:linear",
+    "scope": "Formal components: affine bucket spacing, linear counting and divisor-fiber aggregation.",
+    "declarations": [
+      {
+        "module": "GeneralG120DenominatorFiber",
+        "named_declaration": "CollatzFormal.GeneralG120.affine_bucket_spacing",
+        "source_sha256": "e5aa9419b40bfe3703f226d576cfd9ba2960f125e59c36b99444571cf3edab43"
+      },
+      {
+        "module": "GeneralG121LinearPacking",
+        "named_declaration": "CollatzFormal.GeneralG121.linear_count",
+        "source_sha256": "d2ded7b435c8c7a0c9e442b9b79dd145fd7803fd24a7672e00c02e0893d21e86"
+      },
+      {
+        "module": "GeneralG122DivisorAggregation",
+        "named_declaration": "CollatzFormal.GeneralG122.uniform_fiber_bound",
+        "source_sha256": "a3503abfd825bbb4e6028ae0acdff7eebdff72e83e289cf459514900de7929b1"
+      }
+    ]
+  },
+  {
+    "result": "thm:stop",
+    "scope": "Formal components: unique reverse fiber, stopping budget and code cardinality; the word-level injection is assembled above.",
+    "declarations": [
+      {
+        "module": "GeneralG127StoppingFiber",
+        "named_declaration": "CollatzFormal.GeneralG127.unique_reverse",
+        "source_sha256": "e899e35e89357493760ecff531dcd58dfe33df8b140acb5f866cfcb52f6496e0"
+      },
+      {
+        "module": "GeneralG127StoppingFiber",
+        "named_declaration": "CollatzFormal.GeneralG127.stop_budget",
+        "source_sha256": "e899e35e89357493760ecff531dcd58dfe33df8b140acb5f866cfcb52f6496e0"
+      },
+      {
+        "module": "GeneralG129StoppingCount",
+        "named_declaration": "CollatzFormal.GeneralG129.code_card",
+        "source_sha256": "685664cf15db3192deab18976c0f1c7921aba0d0ff915ee1af53e381f5bd4861"
+      },
+      {
+        "module": "GeneralG129StoppingCount",
+        "named_declaration": "CollatzFormal.GeneralG129.prefix_count",
+        "source_sha256": "685664cf15db3192deab18976c0f1c7921aba0d0ff915ee1af53e381f5bd4861"
+      }
+    ]
+  },
+  {
+    "result": "thm:escape",
+    "scope": "Formal components: signed defect divisibility and the nonnegative-initial-value escape specialization. The proof above establishes the absolute-value bound for signed initial values.",
+    "declarations": [
+      {
+        "module": "GeneralG103SignedDenominatorEscape",
+        "named_declaration": "CollatzFormal.GeneralG103.signed_defect_divisible",
+        "source_sha256": "ab67eaef6583d0c5c8801fbc491e95b94d61a4e61800132bc550ed7388e77b59"
+      },
+      {
+        "module": "GeneralG103SignedDenominatorEscape",
+        "named_declaration": "CollatzFormal.GeneralG103.word_nonreturn_escape",
+        "source_sha256": "ab67eaef6583d0c5c8801fbc491e95b94d61a4e61800132bc550ed7388e77b59"
+      }
+    ]
+  },
+  {
+    "result": "thm:div",
+    "scope": "Formal ingredient: finite nonreturn escape bound; the orbit asymptotics and logarithmic-form estimate give the limit above.",
+    "declarations": [
+      {
+        "module": "GeneralG103SignedDenominatorEscape",
+        "named_declaration": "CollatzFormal.GeneralG103.word_nonreturn_escape",
+        "source_sha256": "ab67eaef6583d0c5c8801fbc491e95b94d61a4e61800132bc550ed7388e77b59"
+      }
+    ]
+  },
+  {
+    "result": "thm:transport",
+    "scope": "Formal counterparts: prefix and suffix cancellation transport with explicit coprimality premises.",
+    "declarations": [
+      {
+        "module": "GeneralG131CancellationTransport",
+        "named_declaration": "CollatzFormal.GeneralG131.prefix_transport",
+        "source_sha256": "269ee7da894ee81a29b1fe224bfa8f30c602bf0fb6b077fcee98c454c31fd065"
+      },
+      {
+        "module": "GeneralG131CancellationTransport",
+        "named_declaration": "CollatzFormal.GeneralG131.suffix_transport",
+        "source_sha256": "269ee7da894ee81a29b1fe224bfa8f30c602bf0fb6b077fcee98c454c31fd065"
+      },
+      {
+        "module": "GeneralG132CancellationRenewal",
+        "named_declaration": "CollatzFormal.GeneralG132.adjacent_unit",
+        "source_sha256": "ed1709a241e679f6a5758f967be9b08800a59aab605d6074ca5ce616f1ce49fa"
+      }
+    ]
+  },
+  {
+    "result": "thm:return",
+    "scope": "Formal components: affine return equivalence and orbit-clock characterization over a ring with the specified units; the modular specialization is given above.",
+    "declarations": [
+      {
+        "module": "GeneralG135ModularAffineReturn",
+        "named_declaration": "CollatzFormal.GeneralG135.affine_return_iff",
+        "source_sha256": "95f815af50d5bdad46268de39f39a3de27920a7533708432ba51caf6c3001063"
+      },
+      {
+        "module": "GeneralG136OrbitClock",
+        "named_declaration": "CollatzFormal.GeneralG136.clock_position_iff",
+        "source_sha256": "917e50e665a2f6b545789698100c52dcf4ec14e687ddc1ebab730962db20c7a5"
+      },
+      {
+        "module": "GeneralG136OrbitClock",
+        "named_declaration": "CollatzFormal.GeneralG136.clock_return_iff",
+        "source_sha256": "917e50e665a2f6b545789698100c52dcf4ec14e687ddc1ebab730962db20c7a5"
+      }
+    ]
+  },
+  {
+    "result": "\\subsection{Composition entropy}",
+    "scope": "Formal ingredients: survivor rotation and the variational optimizer for the fixed-composition rate.",
+    "declarations": [
+      {
+        "module": "GeneralG74SurvivorWords",
+        "named_declaration": "CollatzFormal.GeneralG74.survivor_rotation_exists",
+        "source_sha256": "0d6ad526e2ea3e3cf9701e9ea2a8d6a80e894bca1710a4b7526fce8fa4c72254"
+      },
+      {
+        "module": "GeneralG75SurvivorRotation",
+        "named_declaration": "CollatzFormal.GeneralG75.survivor_rotation_partition",
+        "source_sha256": "415b8dee1563cf9ad699a91204d3a93944c1a82ba14359c3802e64226b99cd87"
+      },
+      {
+        "module": "GeneralG76SurvivorRates",
+        "named_declaration": "CollatzFormal.GeneralG76.survivorFluid_maximizes",
+        "source_sha256": "652f8cd75f933f2610e2a27e410a59853433a971cfafc891fcd222c941f20ac2"
+      }
+    ]
+  },
+  {
+    "result": "\\subsection{Correlated mixtures rather than a scalar flow}",
+    "scope": "Formal counterparts: exact guarded composition and precision consumption.",
+    "declarations": [
+      {
+        "module": "GeneralG100GuardedResidueRG",
+        "named_declaration": "CollatzFormal.GeneralG100.guarded_exact",
+        "source_sha256": "a15b823078a8419d3e9a2c45de739763502d526741ee78f0da8a92165452c52c"
+      },
+      {
+        "module": "GeneralG100GuardedResidueRG",
+        "named_declaration": "CollatzFormal.GeneralG100.guarded_assoc",
+        "source_sha256": "a15b823078a8419d3e9a2c45de739763502d526741ee78f0da8a92165452c52c"
+      },
+      {
+        "module": "GeneralG100GuardedResidueRG",
+        "named_declaration": "CollatzFormal.GeneralG100.precision_consumption",
+        "source_sha256": "a15b823078a8419d3e9a2c45de739763502d526741ee78f0da8a92165452c52c"
+      }
+    ]
+  },
+  {
+    "result": "\\subsection{Stationary current under a coarse projection}",
+    "scope": "Formal counterparts: pushforward associativity and the concrete same-marginal denominator counterexample.",
+    "declarations": [
+      {
+        "module": "GeneralG99CorrelatedBlockRG",
+        "named_declaration": "CollatzFormal.GeneralG99.push_assoc",
+        "source_sha256": "ae87bfb7121f69496e5c4186746f4d75199794989703404ff0db5f92defc3abd"
+      },
+      {
+        "module": "GeneralG99CorrelatedBlockRG",
+        "named_declaration": "CollatzFormal.GeneralG99.denominator_nonclosure",
+        "source_sha256": "ae87bfb7121f69496e5c4186746f4d75199794989703404ff0db5f92defc3abd"
+      }
+    ]
+  },
+  {
+    "result": "\\subsection{Switching fixed-point landscape}",
+    "scope": "Analytical derivation of stationary flux projection, log-sum bound and the sufficient fiber-sum closure condition.",
+    "declarations": []
+  },
+  {
+    "result": "\\section{Effective potentials and hidden arithmetic information}",
+    "scope": "Formal components: switching cocycle, signed telescoping and expanding-mixture estimates.",
+    "declarations": [
+      {
+        "module": "GeneralG101SwitchingWork",
+        "named_declaration": "CollatzFormal.GeneralG101.work_cocycle",
+        "source_sha256": "607e309bf7cfd60bb6fca2e0e657045792a7da72404524cb33b373b6f2f00bb6"
+      },
+      {
+        "module": "GeneralG101SwitchingWork",
+        "named_declaration": "CollatzFormal.GeneralG101.signed_telescope",
+        "source_sha256": "607e309bf7cfd60bb6fca2e0e657045792a7da72404524cb33b373b6f2f00bb6"
+      },
+      {
+        "module": "GeneralG102FixedPointMixtures",
+        "named_declaration": "CollatzFormal.GeneralG102.expanding_mixture_bounds",
+        "source_sha256": "51727ca15f526978539569e12c34975f9a68beafe4f5d4b4e482cef9db9d2ea8"
+      }
+    ]
+  },
+  {
+    "result": "\\begin{proposition}[Quantitative merger error]",
+    "scope": "Formal counterparts: grouped variance decomposition and conditional potential curvature.",
+    "declarations": [
+      {
+        "module": "GeneralG109HiddenFluctuations",
+        "named_declaration": "CollatzFormal.GeneralG109.grouped_variance_decomp",
+        "source_sha256": "e71c512417e11d0f2f18a3e76081f7fc23206b63f072cace935cadd0433c2dd4"
+      },
+      {
+        "module": "GeneralG110ConditionalPotential",
+        "named_declaration": "CollatzFormal.GeneralG110.cell_potential_curvature",
+        "source_sha256": "c56cb2f0ca768505bfddb489dd339fe759ae6858c6f419ecede04ecc36b0f879"
+      }
+    ]
+  },
+  {
+    "result": "\\begin{corollary}[Logistic crossover]",
+    "scope": "Formal counterparts: finite Gibbs differentiation and susceptibility.",
+    "declarations": [
+      {
+        "module": "GeneralG105FiniteGibbsCalculus",
+        "named_declaration": "CollatzFormal.GeneralG105.fluctuation_response",
+        "source_sha256": "59c6db5a8ca8ca33faf89aa335d77909231f7613fc778bb0b571ef4633b273db"
+      },
+      {
+        "module": "GeneralG105FiniteGibbsCalculus",
+        "named_declaration": "CollatzFormal.GeneralG105.log_partition_response",
+        "source_sha256": "59c6db5a8ca8ca33faf89aa335d77909231f7613fc778bb0b571ef4633b273db"
+      },
+      {
+        "module": "GeneralG106Susceptibility",
+        "named_declaration": "CollatzFormal.GeneralG106.susceptibility",
+        "source_sha256": "037832c819501d91ff2e259c7ac3516ec12db8339db6cc0606f01114cf0780c0"
+      }
+    ]
+  },
+  {
+    "result": "\\section{Block renormalization and switching work}",
+    "scope": "Formal components: tangent partition, balanced cumulants and the two-point covariance algebra; the joint limit is derived above.",
+    "declarations": [
+      {
+        "module": "GeneralG113TangentResponse",
+        "named_declaration": "CollatzFormal.GeneralG113.actual_tangent_partition",
+        "source_sha256": "8161fd063a793c0c33e4486959566298603408d0dbd39d3730c94f2d8924a27e"
+      },
+      {
+        "module": "GeneralG114CriticalCumulants",
+        "named_declaration": "CollatzFormal.GeneralG114.balanced_cumulants",
+        "source_sha256": "cbe9cdbe214183bce17f2243256a3b55da5c83e5a0ededd7fdcf744737c052d4"
+      },
+      {
+        "module": "GeneralG114CriticalCumulants",
+        "named_declaration": "CollatzFormal.GeneralG114.two_point_cross_covariance",
+        "source_sha256": "cbe9cdbe214183bce17f2243256a3b55da5c83e5a0ededd7fdcf744737c052d4"
+      }
+    ]
+  },
+  {
+    "result": "\\subsection{Causal response in a stationary process}",
+    "scope": "Formal components: invariant-weight induction and adjoint flux. The Hatano--Sasa interpretation and housekeeping split follow from the analytical path calculation above.",
+    "declarations": [
+      {
+        "module": "GeneralG153ProtocolInduction",
+        "named_declaration": "CollatzFormal.GeneralG153.weightedLaw_eq",
+        "source_sha256": "6d53342174f9b0b8e62c1ce88ece982b5a6b4a71a35c873eaaddc5cab893ca7f"
+      },
+      {
+        "module": "GeneralG148ReverseKernel",
+        "named_declaration": "CollatzFormal.GeneralG148.adjoint_flow",
+        "source_sha256": "85ac9b048015e102cae56ba10a556e0b4dac3386bc0bb1642ae3934c731b9d56"
+      }
+    ]
+  },
+  {
+    "result": "\\subsection{Changing horizon and sequential work}",
+    "scope": "Formal component: finite resolved likelihood ratio; the conditional path entropy calculation is analytical.",
+    "declarations": [
+      {
+        "module": "GeneralG154ResolvedFluctuation",
+        "named_declaration": "CollatzFormal.GeneralG154.resolved_ratio",
+        "source_sha256": "6e09ca6aff8225a6d3145ee320f57b17a1c55cb3a8c2b472495098daee077f0b"
+      }
+    ]
+  },
+  {
+    "result": "\\subsection{Critical work fluctuations and phase equilibrium}",
+    "scope": "Formal components: incremental weight cancellation, two-step growth and final path summation; the full tree identity is derived above.",
+    "declarations": [
+      {
+        "module": "GeneralG149GrowthWeights",
+        "named_declaration": "CollatzFormal.GeneralG149.growth_cancel",
+        "source_sha256": "7a53a52988fd9b9a6aecb66c55523de9fc3dbdecf61b8111134ad2df2c811640"
+      },
+      {
+        "module": "GeneralG149GrowthWeights",
+        "named_declaration": "CollatzFormal.GeneralG149.growth_two_step",
+        "source_sha256": "7a53a52988fd9b9a6aecb66c55523de9fc3dbdecf61b8111134ad2df2c811640"
+      },
+      {
+        "module": "GeneralG149GrowthWeights",
+        "named_declaration": "CollatzFormal.GeneralG149.final_path_sum",
+        "source_sha256": "7a53a52988fd9b9a6aecb66c55523de9fc3dbdecf61b8111134ad2df2c811640"
+      }
+    ]
+  },
+  {
+    "result": "\\section{Cancellation transport and modular returns}",
+    "scope": "Formal counterparts: escape-field shift and finite susceptibility; the critical variance limit follows from the joint phase limit.",
+    "declarations": [
+      {
+        "module": "GeneralG107ActualEscapeResponse",
+        "named_declaration": "CollatzFormal.GeneralG107.actual_escape_moment_partition",
+        "source_sha256": "123b085dfa7b05df2a193ff3f807048304975887f5e694eb4395b00928c70efa"
+      },
+      {
+        "module": "GeneralG107ActualEscapeResponse",
+        "named_declaration": "CollatzFormal.GeneralG107.actual_escape_susceptibility",
+        "source_sha256": "123b085dfa7b05df2a193ff3f807048304975887f5e694eb4395b00928c70efa"
+      },
+      {
+        "module": "GeneralG114CriticalCumulants",
+        "named_declaration": "CollatzFormal.GeneralG114.balanced_escape_coefficient",
+        "source_sha256": "cbe9cdbe214183bce17f2243256a3b55da5c83e5a0ededd7fdcf744737c052d4"
+      }
+    ]
+  },
+  {
+    "result": "\\subsection{Obstruction to a stationary probability on native positive integers}",
+    "scope": "Formal counterpart: equivalence of finite-cutoff escape and pointwise escape.",
+    "declarations": [
+      {
+        "module": "GeneralG98IntegerEscape",
+        "named_declaration": "CollatzFormal.GeneralG98.escape_equiv",
+        "source_sha256": "2fc4739d38f9b9a8c2e796f7a613a166076ec53c75edc3e94ccf8715e939dc8b"
+      }
+    ]
+  },
+  {
+    "result": "ensemble:gibbs",
+    "scope": "Formal counterparts: joint partition and normalized Gibbs law on actual survivor states.",
+    "declarations": [
+      {
+        "module": "GeneralG83SurvivorGibbsBridge",
+        "named_declaration": "CollatzFormal.GeneralG83.survivor_joint_partition",
+        "source_sha256": "e5035e58bda612ba4a8d37b379c59c497a78c04f0b08a763f82b0923f652646c"
+      },
+      {
+        "module": "GeneralG83SurvivorGibbsBridge",
+        "named_declaration": "CollatzFormal.GeneralG83.survivor_joint_pressure",
+        "source_sha256": "e5035e58bda612ba4a8d37b379c59c497a78c04f0b08a763f82b0923f652646c"
+      },
+      {
+        "module": "GeneralG83SurvivorGibbsBridge",
+        "named_declaration": "CollatzFormal.GeneralG83.gibbs_full",
+        "source_sha256": "e5035e58bda612ba4a8d37b379c59c497a78c04f0b08a763f82b0923f652646c"
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "prefix_marginal_counterexample": "exact rational",
+  "protocols": 9,
+  "paths": 243,
+  "coarse_projections": 72,
+  "arithmetic": "rational; log entropy inequalities floating-point"
+}

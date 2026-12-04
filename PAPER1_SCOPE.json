@@ -1,0 +1,726 @@
+{
+  "baseline_modules": 154,
+  "baseline_named_theorems": 647,
+  "selected_modules": 141,
+  "selected_named_theorems": 610,
+  "roots": [
+    "GeneralG01AffineWords",
+    "GeneralG07TranslationInjective",
+    "GeneralG100GuardedResidueRG",
+    "GeneralG101SwitchingWork",
+    "GeneralG102FixedPointMixtures",
+    "GeneralG103SignedDenominatorEscape",
+    "GeneralG105FiniteGibbsCalculus",
+    "GeneralG106Susceptibility",
+    "GeneralG107ActualEscapeResponse",
+    "GeneralG108TwoPhaseScaling",
+    "GeneralG109HiddenFluctuations",
+    "GeneralG110ConditionalPotential",
+    "GeneralG111MergerError",
+    "GeneralG112HigherResponse",
+    "GeneralG113TangentResponse",
+    "GeneralG114CriticalCumulants",
+    "GeneralG116DenominatorProduct",
+    "GeneralG118FutureRange",
+    "GeneralG119ScaleEntropy",
+    "GeneralG120DenominatorFiber",
+    "GeneralG122DivisorAggregation",
+    "GeneralG123ContinuationEntropy",
+    "GeneralG125ReverseFiber",
+    "GeneralG126ContinuationBudget",
+    "GeneralG127StoppingFiber",
+    "GeneralG128MutualInformation",
+    "GeneralG129StoppingCount",
+    "GeneralG12ExactCylinders",
+    "GeneralG130DisplacementCancellation",
+    "GeneralG131CancellationTransport",
+    "GeneralG132CancellationRenewal",
+    "GeneralG133MiddleStopping",
+    "GeneralG134CancellationBudget",
+    "GeneralG135ModularAffineReturn",
+    "GeneralG136OrbitClock",
+    "GeneralG137ReturnOccupancy",
+    "GeneralG138ReturnResponse",
+    "GeneralG139ReturnExclusion",
+    "GeneralG145EnergyBalance",
+    "GeneralG146JarzynskiQuench",
+    "GeneralG147GuardedWork",
+    "GeneralG148ReverseKernel",
+    "GeneralG149GrowthWeights",
+    "GeneralG150CenteredDeletion",
+    "GeneralG151DeletionRecord",
+    "GeneralG152FiniteRelativeEntropy",
+    "GeneralG153ProtocolInduction",
+    "GeneralG154ResolvedFluctuation",
+    "GeneralG35CenteredCoexistence",
+    "GeneralG36SignedSeparation",
+    "GeneralG37TerminalCylinder",
+    "GeneralG39SelectedDeletion",
+    "GeneralG40ActualSuffixCost",
+    "GeneralG41ActualRecordCost",
+    "GeneralG42IntegratedDeletion",
+    "GeneralG43ConcreteDivisorCount",
+    "GeneralG44ActualGcdBuckets",
+    "GeneralG49ActualSectorEnvelope",
+    "GeneralG50IntegralWordCount",
+    "GeneralG67UniformGapLoss",
+    "GeneralG74SurvivorWords",
+    "GeneralG75SurvivorRotation",
+    "GeneralG76SurvivorRates",
+    "GeneralG77SurvivorUpper",
+    "GeneralG79SurvivorPressureLimit",
+    "GeneralG80SurvivorGapBudget",
+    "GeneralG83SurvivorGibbsBridge",
+    "GeneralG87SurvivorCoexistenceMargin",
+    "GeneralG90SurvivorCoexistenceSuppression",
+    "GeneralG94SurvivorMovingCoexistence",
+    "GeneralG95PhaseTilt",
+    "GeneralG96ArithmeticBlockSemigroup",
+    "GeneralG97ExactIntegerTrace",
+    "GeneralG98IntegerEscape",
+    "GeneralG99CorrelatedBlockRG"
+  ],
+  "additional_root_rationales": {
+    "GeneralG35CenteredCoexistence": "finite crossover",
+    "GeneralG36SignedSeparation": "integer displacement separation",
+    "GeneralG37TerminalCylinder": "terminal cylinders",
+    "GeneralG50IntegralWordCount": "integral word counts",
+    "GeneralG107ActualEscapeResponse": "actual escape susceptibility",
+    "GeneralG108TwoPhaseScaling": "two-phase scaling",
+    "GeneralG112HigherResponse": "higher response",
+    "GeneralG113TangentResponse": "tangent concentration support",
+    "GeneralG114CriticalCumulants": "critical cumulants and future counterexample",
+    "GeneralG118FutureRange": "future discrepancy",
+    "GeneralG119ScaleEntropy": "packing entropy",
+    "GeneralG123ContinuationEntropy": "continuation entropy",
+    "GeneralG126ContinuationBudget": "suffix budget",
+    "GeneralG128MutualInformation": "conditional mutual information",
+    "GeneralG138ReturnResponse": "finite prime-power response",
+    "GeneralG139ReturnExclusion": "nested return constraints",
+    "GeneralG150CenteredDeletion": "centered deletion cost",
+    "GeneralG151DeletionRecord": "deletion record injection"
+  },
+  "retained_sha256": {
+    "GeneralG01AffineWords": "430dca9c78085cd95c5e9a2d5e2056583989e4a4268848f3a40fc2f240a23398",
+    "GeneralG02ScaledAction": "4beba03a03ba18af1df19be521a2ecd664ffb080adff15a3590e48544fadc9b2",
+    "GeneralG03AdaptiveCost": "c58cb958482a3934b232643b5db08dd1f8e8e0fe43e4908bc72d51aae31946ea",
+    "GeneralG04PressureChord": "4ebd2da149408eb0d08c90f1899f9a22138cf9e57d930c9ce319f1aa73d7e46b",
+    "GeneralG06OddTranslation": "dd8b6436819b7ee4a5b4d69ce0e1acdc21040cfe8e24ffeae2a189164ac1f870",
+    "GeneralG07TranslationInjective": "857b65c80345b8733a40d07f11d25be3764b906a83d9292973ea4147f1bb5512",
+    "GeneralG08SuffixRecovery": "8caece7a6948d7143e26a69b0c86bbb672197829d71fff770602b865e4a287b9",
+    "GeneralG09AllOneGround": "dc9028bd895955ec639ce2f71860e6efb135c293577871c5ced4339169fe5e6a",
+    "GeneralG100GuardedResidueRG": "a15b823078a8419d3e9a2c45de739763502d526741ee78f0da8a92165452c52c",
+    "GeneralG101SwitchingWork": "607e309bf7cfd60bb6fca2e0e657045792a7da72404524cb33b373b6f2f00bb6",
+    "GeneralG102FixedPointMixtures": "51727ca15f526978539569e12c34975f9a68beafe4f5d4b4e482cef9db9d2ea8",
+    "GeneralG103SignedDenominatorEscape": "ab67eaef6583d0c5c8801fbc491e95b94d61a4e61800132bc550ed7388e77b59",
+    "GeneralG104EscapeThermodynamics": "74c266d02cce3eccabb27f2943bd017aa3b38be3c339c5e7388f8b7e7b7896b0",
+    "GeneralG105FiniteGibbsCalculus": "59c6db5a8ca8ca33faf89aa335d77909231f7613fc778bb0b571ef4633b273db",
+    "GeneralG106Susceptibility": "037832c819501d91ff2e259c7ac3516ec12db8339db6cc0606f01114cf0780c0",
+    "GeneralG107ActualEscapeResponse": "123b085dfa7b05df2a193ff3f807048304975887f5e694eb4395b00928c70efa",
+    "GeneralG108TwoPhaseScaling": "dc6500094ec78b703a91e49ac694a670ad2df595d398374e5e73d44ecc123cd6",
+    "GeneralG109HiddenFluctuations": "e71c512417e11d0f2f18a3e76081f7fc23206b63f072cace935cadd0433c2dd4",
+    "GeneralG10SignedGuards": "6faef379d22f1b44e074bb24e7ee78182fbabc6a3068eb6cb741e01db8daf154",
+    "GeneralG110ConditionalPotential": "c56cb2f0ca768505bfddb489dd339fe759ae6858c6f419ecede04ecc36b0f879",
+    "GeneralG111MergerError": "5fb5c9ec9f0255d52b25d13d2ced246feb9a70f79c495c62802a8e2498d8585c",
+    "GeneralG112HigherResponse": "ce6994dc110538cd001d46cab3274551e493130db5b101415901dc13e5e03601",
+    "GeneralG113TangentResponse": "8161fd063a793c0c33e4486959566298603408d0dbd39d3730c94f2d8924a27e",
+    "GeneralG114CriticalCumulants": "cbe9cdbe214183bce17f2243256a3b55da5c83e5a0ededd7fdcf744737c052d4",
+    "GeneralG115ContinuationDifference": "2a40d92ea590bbca68fa74e4961057155d1968503705be4b86a57135c297b709",
+    "GeneralG116DenominatorProduct": "9dd32853d30b6b848fe93291a8497db5411422e24871ea69ba3336b161f91d6c",
+    "GeneralG117MixturePacking": "03f1e7cbb42382424d2d643d5f3a37bcef825fc49457e07d4035f87d39d6c74e",
+    "GeneralG118FutureRange": "59819a635f194921d83d65ea9e7ded4e86337db42469a07fb93c0c7d1099280d",
+    "GeneralG119ScaleEntropy": "3e15641d6042c558fdbd45dee4099d034d596a15de3183c73529f4f354af3924",
+    "GeneralG11SignedShift": "7243972ee646a0261c76521b6934e83dc02c3ce4aa3805647e56d793f53799d4",
+    "GeneralG120DenominatorFiber": "e5aa9419b40bfe3703f226d576cfd9ba2960f125e59c36b99444571cf3edab43",
+    "GeneralG121LinearPacking": "d2ded7b435c8c7a0c9e442b9b79dd145fd7803fd24a7672e00c02e0893d21e86",
+    "GeneralG122DivisorAggregation": "a3503abfd825bbb4e6028ae0acdff7eebdff72e83e289cf459514900de7929b1",
+    "GeneralG123ContinuationEntropy": "f0b881c859c0280a0548950661bb4c6d6c7eebfaf699ad04a41eeb34fcf5812b",
+    "GeneralG124ConditionalEntropy": "cf89407218a9b78fd5ac2bb07ca61c841f2fecda3e4193596d03d85a0d295329",
+    "GeneralG125ReverseFiber": "2f6d335f76fd7bd6f676d6dfe70dc7a53a77a7ffe2ab6732c8e0df57bd64e731",
+    "GeneralG126ContinuationBudget": "22fae36bec40b9e564e66bc606421e13261456dbb3ea351f51c49d691cc2510c",
+    "GeneralG127StoppingFiber": "e899e35e89357493760ecff531dcd58dfe33df8b140acb5f866cfcb52f6496e0",
+    "GeneralG128MutualInformation": "8c9a7e0cc84d620fcb7fe8ea6807acfd34be30c3e2c2075b07a04ca8814ba14c",
+    "GeneralG129StoppingCount": "685664cf15db3192deab18976c0f1c7921aba0d0ff915ee1af53e381f5bd4861",
+    "GeneralG12ExactCylinders": "23dd77954f4cdfadb3aa1b5ed29660bdabcd88a1b28fec1807926dca2be07815",
+    "GeneralG130DisplacementCancellation": "521fa4e90bbdef59132b5a4a2acecac0d2212c722a3d926493a7786e0706325b",
+    "GeneralG131CancellationTransport": "269ee7da894ee81a29b1fe224bfa8f30c602bf0fb6b077fcee98c454c31fd065",
+    "GeneralG132CancellationRenewal": "ed1709a241e679f6a5758f967be9b08800a59aab605d6074ca5ce616f1ce49fa",
+    "GeneralG133MiddleStopping": "d12a289b935aa5a0a898724ee83bca5e53983022f7c17aeba3052a6d351bccb5",
+    "GeneralG134CancellationBudget": "b25406c06f37b1416f2f50a50abde0ab81b3c5081aece35ea232689320e9da46",
+    "GeneralG135ModularAffineReturn": "95f815af50d5bdad46268de39f39a3de27920a7533708432ba51caf6c3001063",
+    "GeneralG136OrbitClock": "917e50e665a2f6b545789698100c52dcf4ec14e687ddc1ebab730962db20c7a5",
+    "GeneralG137ReturnOccupancy": "add01ca575d366df12df75efe836f1bcff0d400556850e69f3233bdec3f78872",
+    "GeneralG138ReturnResponse": "7ad4005d51558830ef8f0e45e462c2b55642ff7c21474d44d9754e0c85da59ca",
+    "GeneralG139ReturnExclusion": "1baf959f39c938b82eb8c1d9762407056def1d6b9d617afc67927e950b6decf9",
+    "GeneralG13GapUnits": "4b00f3e2ac72b71aab57bbc3e125a3f36cd45373b4af2fcc55e764bbd8538026",
+    "GeneralG145EnergyBalance": "b28ab32aae867b4b77a3cf4876bc341a0e9ec77b65f9587101f39c610c4f5175",
+    "GeneralG146JarzynskiQuench": "0d64fbdc981bed88d4adb4860709df60d047391e315f73ff85d84b2ac2dae0d0",
+    "GeneralG147GuardedWork": "4f45ad6c2169168275f89617d0ddc0d3c399354f7ebb44daf5918f8e0020eb6a",
+    "GeneralG148ReverseKernel": "85ac9b048015e102cae56ba10a556e0b4dac3386bc0bb1642ae3934c731b9d56",
+    "GeneralG149GrowthWeights": "7a53a52988fd9b9a6aecb66c55523de9fc3dbdecf61b8111134ad2df2c811640",
+    "GeneralG14CyclicGcd": "ca4914f413e0682add59669f8f087b5ba9c5b3cd36c8cee1cb5f069206a01451",
+    "GeneralG150CenteredDeletion": "31beeaf621ce229aa1dcc4fb5c0ce5a2bf6b3db9f8edb7762f40e81416ee4da5",
+    "GeneralG151DeletionRecord": "62472514ac88b529814ec18952d52061f870af0bcf244fd565c03d0bdf1d1b1d",
+    "GeneralG152FiniteRelativeEntropy": "35f04ff404d81cedf71911a19d662f564a68a8e95427492e19d1d6af1291cf23",
+    "GeneralG153ProtocolInduction": "6d53342174f9b0b8e62c1ce88ece982b5a6b4a71a35c873eaaddc5cab893ca7f",
+    "GeneralG154ResolvedFluctuation": "6e09ca6aff8225a6d3145ee320f57b17a1c55cb3a8c2b472495098daee077f0b",
+    "GeneralG15SuffixGapRecovery": "1e6d7976f3bf137311be5dd1fa3c7e2060b0a6d4316582b1c9f358de8c41d997",
+    "GeneralG16CenteredCut": "756a24ddb9d9495986dee619fcf1ae752ad22be88c693999b534bd11998b267a",
+    "GeneralG17SuffixEnvelope": "51927f67ab65c4916ca298b18c7fe837f987cb88a66d728029e700d3600580fc",
+    "GeneralG18AdaptiveThreshold": "d4dfc9dddbbf992ea484179a414b858b3c1e0d729cc086bb5ef058485582e773",
+    "GeneralG19DeletionRecord": "3772525c802dadfda63bb12943a82c3033f626754a08706aabbe37563084aeb2",
+    "GeneralG20FiniteRecordCount": "6d2c8db409cbd72d37d2add6dc8fe155b903a5a96b8aa9651331b34ea2fa8adb",
+    "GeneralG21Rotation": "4740811287e19f6cd1c9eea7dbea6495983b09215673bd81e6cd517c017d298a",
+    "GeneralG22PrefixWalk": "a68210ac5ecfd08c03f42b554d144b7c4c9e4a89d4f9821c1f9127b40b8811d3",
+    "GeneralG23ActualRecords": "2b4dd3cd40510815b21c98f88f6766c11e75160efc39f2280b1df95aa6e9f313",
+    "GeneralG24WordBox": "d207cfe8d2f6cbddb2482289b51239d691a255257e4a9f2e4a1170c7723fa810",
+    "GeneralG25EntropyTangent": "700999226224ddd43452946fc07d78166d0c10500ea89b8b98ef16238d128dc8",
+    "GeneralG26DeletionBudget": "ad875343cbe39dfd05559070cdc123f7db7b9ec186a4c2f59ee695b6d8a4433f",
+    "GeneralG29ActualDenominator": "69886543e02204469d1b8f6a07f818499788fd7f7619b0285207f6fe06e88dfe",
+    "GeneralG30SectorPressure": "36bc38fe4799fc67b673652674369f7209fefc8f160be6055fb564adfb2a691c",
+    "GeneralG31PartitionBounds": "2f5ef762af4225bc7c4760bef621db1d1e51c19ab7034080476dd1cd1a60b53a",
+    "GeneralG35CenteredCoexistence": "bf5e8db8aace33a59ef2ebc07e7e645122ccbb04d957508287419db90af5242c",
+    "GeneralG36SignedSeparation": "39ebf337b3eb93c3c981be2d7ac4b0f6540844ebd030b2ba6d6c554e2e3a4f74",
+    "GeneralG37TerminalCylinder": "b6075d6725dcea86671e642c98a664504e0bdf7f4bef7abc09451f95296f24e4",
+    "GeneralG39SelectedDeletion": "cdf20711ad12fb11d44a96ac8b9e8ddf63ed7ce387e0e6db06e56605f9ecbec9",
+    "GeneralG40ActualSuffixCost": "60a926d3289424decb91441f54e788237e61dceb1595c62d45773919289f19ba",
+    "GeneralG41ActualRecordCost": "7a37f06b48536620c7cc3669d6009c5e6449d572be0762f408712df0b3a8024f",
+    "GeneralG42IntegratedDeletion": "7211514bf6f54b8ba1eeeb29eb876d49810847a0be4d5c55e963380c77025353",
+    "GeneralG43ConcreteDivisorCount": "19c099e635b1101f25e2f701f33820b048e42ef45dc006272ab08cbc1c55b170",
+    "GeneralG44ActualGcdBuckets": "0d7be08da5ca5613bc56a6c3027b451d96462e6c48355da0c7bfbb607729a472",
+    "GeneralG45ActualDivisorTail": "ab75f20dade454dc5f7cadd3c5f1b7d66534c3dd3c8910daa85e70536162fdd7",
+    "GeneralG46ActualCancellationMoment": "c99f46d55c46ef92af5755e0e0ccee95befe4afed0ffeec2cd074d725c530ca9",
+    "GeneralG47ActualSectorWeight": "215cd47246e2d1c14ceb3c7afbfb37ff7daf34433cead783f0521ae8f1e03ccb",
+    "GeneralG48FinitePartition": "caa51f311267fd5e95fe3add88298c5c3a75e6df572943109c3bbec9ed91294a",
+    "GeneralG49ActualSectorEnvelope": "fb1ba590cf02eac048ea2ff2b9075cc264ef5130d2e716b182433151cebb2c09",
+    "GeneralG50IntegralWordCount": "aa639bf312f63887c99619875cf1c755aac89de94c22a9c67e34023f69157eeb",
+    "GeneralG51DivisorProduct": "51bf603c40b551bcdca887566d642e9692f2d1410dc452c33c9cd77a75e1b829",
+    "GeneralG52UniformDivisor": "9525f77bb507ce470014ef4efdadf49dc12c1deb8756504acc0c8f3b8ed00ad2",
+    "GeneralG53CompositionCount": "4af7088a72fe1f9fe0a9eb0b5bb19bb0c11a8bd7708e1580ea6a87490561105e",
+    "GeneralG54ConcretePressureBounds": "737fc710710ab6cf2ee86946a72c3a6395531920f499d3983f53637b7de7ca7b",
+    "GeneralG56CompositionLower": "68a0789cf9840fd3c92adf9a6cba9b4b38369c6b64d418d65e88bb0711bc8bb6",
+    "GeneralG57LogComposition": "2b712865e51f47b01831b4e1ad594d04ba69df015351d447900519787e3c24e6",
+    "GeneralG58UniformGapDivisors": "87515fd280dd5be277d7bdfa816a40b1987b2b5607cab67f1ed838630d19ae93",
+    "GeneralG59NormalizedCancellation": "92c16ccf2f572c031571f090caccf20b6b69e504fc89e65c4e0688febeb184af",
+    "GeneralG60ActualValuationTail": "af45a2ebad8c443b4d31f0b32fd8bd22dec0a3e4800e6497a0b48c04111510f9",
+    "GeneralG61ActualFluidLower": "183b16c026628b53915d84357e1991f42128390eda02141fe4e33f26d564707a",
+    "GeneralG62InfinitePartition": "962f65913adc023f783aa88aa1c4dd5c5cf0cee9c066f9a4a19d691a9252a672",
+    "GeneralG63OffResonantGap": "1668997346560e686ae5601cdbed699cc153ab5b887047e8c938c0d10931e699",
+    "GeneralG64PositivePressureUpper": "db9a7725d1ed67ce1174abfcf8800f6b29423273368e406c89cb671955b614a9",
+    "GeneralG65PositiveFluidLimit": "7d9ecbd3506fbbc9d53f940dd12bf749614214e6ccc6c68fedb08655c06e8074",
+    "GeneralG66PositivePressureLimit": "eec3570ba6f1b01d8ba21f322831683935dff6fa42c4998a1aa38f6833f6ee2a",
+    "GeneralG67UniformGapLoss": "579db6b31ade9c00ab53f808e80e2a5c0dde2dd268a08d102c8d3dfbcef3acdd",
+    "GeneralG68WeightedDeletion": "7ef53b5a80f8ba0c91253cdcba8874ea8f894bf1ee6bbb33efd634f27ad73892",
+    "GeneralG69AttractiveSector": "14c00564f8a1528df627309af10ddd11ee72e2485acd70fb8595b2644469da0a",
+    "GeneralG70AttractiveVariational": "d460d531ddcdeaec7b68067f66f2678985fe3059cb79a90cccf454f5dee9da4b",
+    "GeneralG71AttractiveLowerLimit": "992aa8ebabfba793c1bdbf9cc3d9354a24283e220370c0270eb373262994926a",
+    "GeneralG72AttractiveUniformUpper": "4f79279cea9c09c28fc9dc13a3a28b66aa67c19866ea537131561e9bfdcc8be7",
+    "GeneralG73AttractivePressureLimit": "3a01a00c43dbdbefb018029fa6a24f3491660536ae4661441a2076e0c6a24e61",
+    "GeneralG74SurvivorWords": "0d6ad526e2ea3e3cf9701e9ea2a8d6a80e894bca1710a4b7526fce8fa4c72254",
+    "GeneralG75SurvivorRotation": "415b8dee1563cf9ad699a91204d3a93944c1a82ba14359c3802e64226b99cd87",
+    "GeneralG76SurvivorRates": "652f8cd75f933f2610e2a27e410a59853433a971cfafc891fcd222c941f20ac2",
+    "GeneralG77SurvivorUpper": "28ecfa3949cd8073738157b10db924b96bf57d5fdd9464deadc3e3a9d6a70e5e",
+    "GeneralG78SurvivorPositiveLower": "1d207e1dafa8c8a0e40cc2b55f8632c3d6b383b1acd1a49298ee0ee44a37c606",
+    "GeneralG79SurvivorPressureLimit": "fb2f4222e0d8229f9401e4e8fdd9ebea4ab0bcb351a950e6d50036f9cdc493e7",
+    "GeneralG80SurvivorGapBudget": "c010065fb4d35020fd0dd58f32b6e9d394b80113d8a2ec9b4c36cf4b3ad75670",
+    "GeneralG81SurvivorPhaseResponse": "c65f1a15876d92967391c07b31c48e9550edd55a572c7b3668de770f84a09e6f",
+    "GeneralG82SurvivorConcentration": "5d4dce04be1da037824e995a07b90d34f93a6a971cba66d3636615e69a05bd92",
+    "GeneralG83SurvivorGibbsBridge": "e5035e58bda612ba4a8d37b379c59c497a78c04f0b08a763f82b0923f652646c",
+    "GeneralG84SurvivorActualTails": "2dff4ec4acaa46a81a157c31de32cf4d94378ff6d312e00a6a75226cc0dfbf70",
+    "GeneralG85SurvivorRestrictedChord": "6ab165f88df5a3d6d3d97c1590a9decbf81ceef85fcf04b44287cd56ad908fac",
+    "GeneralG86SurvivorRestrictedMass": "cac7ab1263c15b23d1dba8efaaa59e69b808313a489cae72ec93c37f4d631364",
+    "GeneralG87SurvivorCoexistenceMargin": "a0de617141736595a65f35ae5bfc36ac9e547cf31e89cd90332498db11b4c512",
+    "GeneralG88SurvivorBucketMargin": "f33bbf41f55ebd21a766cc7d03e7ba979a8e82df5a3c1d453c9dc2dd86210954",
+    "GeneralG89SurvivorRestrictedDivisors": "73cff07075f956bd055e56eeb94440c45c10ff4328cc5908bd222e9ad79314e2",
+    "GeneralG90SurvivorCoexistenceSuppression": "d89f98d032600b27e692697e1f2a5b931f02c4212691f2b1a8221368ba9a4c88",
+    "GeneralG91SurvivorPhasePartitions": "c557d16e0371d6a170b3f7a90ab5e13c5c57654313052718edac7acd32767807",
+    "GeneralG92SurvivorPhaseBrackets": "bc1b1692101de4e112befd8d4ac32985f05bf5ce77afef305aef522dc727f18d",
+    "GeneralG93SurvivorBalancedField": "5eb58df1a5e7d339466932855c6894638f56f5fcba5079b157a20a5102cbfb13",
+    "GeneralG94SurvivorMovingCoexistence": "00f27165cd82c091fac60aa2690b4d5bf201b510d4473ff081da06fdb5f536b1",
+    "GeneralG95PhaseTilt": "4741dbae69229a76fcd879f0af558dbd0a98a59fc93d0b46786dcc6b8f5170e7",
+    "GeneralG96ArithmeticBlockSemigroup": "57a287e983583b524c85fa088d4989a1a970c1ad56df36a5cb1252a804041aca",
+    "GeneralG97ExactIntegerTrace": "c52b912bd3dac634d19a26cef7843d2ebd1193c896e4c4e0b6f1d17aa78cf01b",
+    "GeneralG98IntegerEscape": "2fc4739d38f9b9a8c2e796f7a613a166076ec53c75edc3e94ccf8715e939dc8b",
+    "GeneralG99CorrelatedBlockRG": "ae87bfb7121f69496e5c4186746f4d75199794989703404ff0db5f92defc3abd"
+  },
+  "omitted": {
+    "GeneralG05TransferObstruction": {
+      "named_theorems": 3,
+      "reason": "Not required by selected manuscript roots or their transitive imports"
+    },
+    "GeneralG140CollisionComposition": {
+      "named_theorems": 2,
+      "reason": "Outside claimed cancellation scaling scope"
+    },
+    "GeneralG141FiniteReturnCutoff": {
+      "named_theorems": 2,
+      "reason": "Outside claimed cancellation scaling scope"
+    },
+    "GeneralG142IntervalLogBudget": {
+      "named_theorems": 3,
+      "reason": "Outside claimed cancellation scaling scope"
+    },
+    "GeneralG143CubicReturnBudget": {
+      "named_theorems": 3,
+      "reason": "Outside claimed cancellation scaling scope"
+    },
+    "GeneralG144ReturnPressureComparison": {
+      "named_theorems": 3,
+      "reason": "Outside claimed cancellation scaling scope"
+    },
+    "GeneralG27DivisorMoments": {
+      "named_theorems": 3,
+      "reason": "Not required by selected manuscript roots or their transitive imports"
+    },
+    "GeneralG28FiniteTail": {
+      "named_theorems": 2,
+      "reason": "Not required by selected manuscript roots or their transitive imports"
+    },
+    "GeneralG32PressureLimitBridge": {
+      "named_theorems": 2,
+      "reason": "Not required by selected manuscript roots or their transitive imports"
+    },
+    "GeneralG33PhaseResponse": {
+      "named_theorems": 3,
+      "reason": "Not required by selected manuscript roots or their transitive imports"
+    },
+    "GeneralG34MicroscopicRun": {
+      "named_theorems": 3,
+      "reason": "Not required by selected manuscript roots or their transitive imports"
+    },
+    "GeneralG38TransferPowers": {
+      "named_theorems": 4,
+      "reason": "Not required by selected manuscript roots or their transitive imports"
+    },
+    "GeneralG55FiniteFirstDescent": {
+      "named_theorems": 4,
+      "reason": "Not required by selected manuscript roots or their transitive imports"
+    }
+  },
+  "imports": {
+    "GeneralG01AffineWords": [],
+    "GeneralG02ScaledAction": [],
+    "GeneralG03AdaptiveCost": [],
+    "GeneralG04PressureChord": [],
+    "GeneralG06OddTranslation": [
+      "GeneralG01AffineWords"
+    ],
+    "GeneralG07TranslationInjective": [
+      "GeneralG06OddTranslation"
+    ],
+    "GeneralG08SuffixRecovery": [
+      "GeneralG07TranslationInjective"
+    ],
+    "GeneralG09AllOneGround": [
+      "GeneralG06OddTranslation"
+    ],
+    "GeneralG100GuardedResidueRG": [
+      "GeneralG97ExactIntegerTrace"
+    ],
+    "GeneralG101SwitchingWork": [],
+    "GeneralG102FixedPointMixtures": [],
+    "GeneralG103SignedDenominatorEscape": [
+      "GeneralG97ExactIntegerTrace"
+    ],
+    "GeneralG104EscapeThermodynamics": [
+      "GeneralG103SignedDenominatorEscape",
+      "GeneralG83SurvivorGibbsBridge"
+    ],
+    "GeneralG105FiniteGibbsCalculus": [
+      "GeneralG104EscapeThermodynamics"
+    ],
+    "GeneralG106Susceptibility": [
+      "GeneralG105FiniteGibbsCalculus"
+    ],
+    "GeneralG107ActualEscapeResponse": [
+      "GeneralG106Susceptibility"
+    ],
+    "GeneralG108TwoPhaseScaling": [
+      "GeneralG107ActualEscapeResponse",
+      "GeneralG95PhaseTilt"
+    ],
+    "GeneralG109HiddenFluctuations": [
+      "GeneralG106Susceptibility"
+    ],
+    "GeneralG10SignedGuards": [
+      "GeneralG01AffineWords"
+    ],
+    "GeneralG110ConditionalPotential": [
+      "GeneralG109HiddenFluctuations"
+    ],
+    "GeneralG111MergerError": [
+      "GeneralG110ConditionalPotential"
+    ],
+    "GeneralG112HigherResponse": [
+      "GeneralG106Susceptibility"
+    ],
+    "GeneralG113TangentResponse": [
+      "GeneralG107ActualEscapeResponse",
+      "GeneralG111MergerError"
+    ],
+    "GeneralG114CriticalCumulants": [
+      "GeneralG108TwoPhaseScaling",
+      "GeneralG112HigherResponse"
+    ],
+    "GeneralG115ContinuationDifference": [
+      "GeneralG96ArithmeticBlockSemigroup"
+    ],
+    "GeneralG116DenominatorProduct": [
+      "GeneralG115ContinuationDifference"
+    ],
+    "GeneralG117MixturePacking": [
+      "GeneralG116DenominatorProduct"
+    ],
+    "GeneralG118FutureRange": [
+      "GeneralG111MergerError",
+      "GeneralG114CriticalCumulants"
+    ],
+    "GeneralG119ScaleEntropy": [
+      "GeneralG117MixturePacking"
+    ],
+    "GeneralG11SignedShift": [
+      "GeneralG10SignedGuards"
+    ],
+    "GeneralG120DenominatorFiber": [
+      "GeneralG116DenominatorProduct"
+    ],
+    "GeneralG121LinearPacking": [
+      "GeneralG117MixturePacking",
+      "GeneralG120DenominatorFiber"
+    ],
+    "GeneralG122DivisorAggregation": [
+      "GeneralG117MixturePacking"
+    ],
+    "GeneralG123ContinuationEntropy": [
+      "GeneralG119ScaleEntropy"
+    ],
+    "GeneralG124ConditionalEntropy": [
+      "GeneralG109HiddenFluctuations"
+    ],
+    "GeneralG125ReverseFiber": [
+      "GeneralG120DenominatorFiber"
+    ],
+    "GeneralG126ContinuationBudget": [
+      "GeneralG123ContinuationEntropy"
+    ],
+    "GeneralG127StoppingFiber": [
+      "GeneralG121LinearPacking",
+      "GeneralG125ReverseFiber"
+    ],
+    "GeneralG128MutualInformation": [
+      "GeneralG124ConditionalEntropy"
+    ],
+    "GeneralG129StoppingCount": [
+      "GeneralG124ConditionalEntropy",
+      "GeneralG127StoppingFiber"
+    ],
+    "GeneralG12ExactCylinders": [
+      "GeneralG11SignedShift"
+    ],
+    "GeneralG130DisplacementCancellation": [
+      "GeneralG103SignedDenominatorEscape"
+    ],
+    "GeneralG131CancellationTransport": [
+      "GeneralG130DisplacementCancellation"
+    ],
+    "GeneralG132CancellationRenewal": [
+      "GeneralG131CancellationTransport"
+    ],
+    "GeneralG133MiddleStopping": [
+      "GeneralG127StoppingFiber"
+    ],
+    "GeneralG134CancellationBudget": [
+      "GeneralG129StoppingCount",
+      "GeneralG130DisplacementCancellation"
+    ],
+    "GeneralG135ModularAffineReturn": [
+      "GeneralG131CancellationTransport"
+    ],
+    "GeneralG136OrbitClock": [
+      "GeneralG135ModularAffineReturn"
+    ],
+    "GeneralG137ReturnOccupancy": [],
+    "GeneralG138ReturnResponse": [
+      "GeneralG105FiniteGibbsCalculus"
+    ],
+    "GeneralG139ReturnExclusion": [
+      "GeneralG121LinearPacking",
+      "GeneralG130DisplacementCancellation"
+    ],
+    "GeneralG13GapUnits": [
+      "GeneralG12ExactCylinders"
+    ],
+    "GeneralG145EnergyBalance": [],
+    "GeneralG146JarzynskiQuench": [
+      "GeneralG83SurvivorGibbsBridge"
+    ],
+    "GeneralG147GuardedWork": [
+      "GeneralG146JarzynskiQuench"
+    ],
+    "GeneralG148ReverseKernel": [],
+    "GeneralG149GrowthWeights": [],
+    "GeneralG14CyclicGcd": [
+      "GeneralG13GapUnits"
+    ],
+    "GeneralG150CenteredDeletion": [],
+    "GeneralG151DeletionRecord": [
+      "GeneralG120DenominatorFiber"
+    ],
+    "GeneralG152FiniteRelativeEntropy": [],
+    "GeneralG153ProtocolInduction": [],
+    "GeneralG154ResolvedFluctuation": [],
+    "GeneralG15SuffixGapRecovery": [
+      "GeneralG08SuffixRecovery",
+      "GeneralG14CyclicGcd"
+    ],
+    "GeneralG16CenteredCut": [],
+    "GeneralG17SuffixEnvelope": [
+      "GeneralG01AffineWords"
+    ],
+    "GeneralG18AdaptiveThreshold": [
+      "GeneralG03AdaptiveCost"
+    ],
+    "GeneralG19DeletionRecord": [
+      "GeneralG15SuffixGapRecovery"
+    ],
+    "GeneralG20FiniteRecordCount": [],
+    "GeneralG21Rotation": [
+      "GeneralG14CyclicGcd"
+    ],
+    "GeneralG22PrefixWalk": [
+      "GeneralG16CenteredCut",
+      "GeneralG21Rotation"
+    ],
+    "GeneralG23ActualRecords": [
+      "GeneralG19DeletionRecord",
+      "GeneralG20FiniteRecordCount",
+      "GeneralG21Rotation"
+    ],
+    "GeneralG24WordBox": [
+      "GeneralG01AffineWords",
+      "GeneralG21Rotation"
+    ],
+    "GeneralG25EntropyTangent": [
+      "GeneralG24WordBox"
+    ],
+    "GeneralG26DeletionBudget": [
+      "GeneralG03AdaptiveCost",
+      "GeneralG18AdaptiveThreshold",
+      "GeneralG20FiniteRecordCount"
+    ],
+    "GeneralG29ActualDenominator": [
+      "GeneralG09AllOneGround",
+      "GeneralG21Rotation"
+    ],
+    "GeneralG30SectorPressure": [
+      "GeneralG04PressureChord"
+    ],
+    "GeneralG31PartitionBounds": [
+      "GeneralG29ActualDenominator"
+    ],
+    "GeneralG35CenteredCoexistence": [],
+    "GeneralG36SignedSeparation": [
+      "GeneralG02ScaledAction",
+      "GeneralG15SuffixGapRecovery",
+      "GeneralG29ActualDenominator"
+    ],
+    "GeneralG37TerminalCylinder": [
+      "GeneralG12ExactCylinders"
+    ],
+    "GeneralG39SelectedDeletion": [
+      "GeneralG22PrefixWalk",
+      "GeneralG23ActualRecords"
+    ],
+    "GeneralG40ActualSuffixCost": [
+      "GeneralG17SuffixEnvelope",
+      "GeneralG39SelectedDeletion"
+    ],
+    "GeneralG41ActualRecordCost": [
+      "GeneralG25EntropyTangent",
+      "GeneralG40ActualSuffixCost"
+    ],
+    "GeneralG42IntegratedDeletion": [
+      "GeneralG26DeletionBudget",
+      "GeneralG41ActualRecordCost"
+    ],
+    "GeneralG43ConcreteDivisorCount": [
+      "GeneralG42IntegratedDeletion"
+    ],
+    "GeneralG44ActualGcdBuckets": [
+      "GeneralG29ActualDenominator",
+      "GeneralG43ConcreteDivisorCount"
+    ],
+    "GeneralG45ActualDivisorTail": [
+      "GeneralG44ActualGcdBuckets"
+    ],
+    "GeneralG46ActualCancellationMoment": [
+      "GeneralG45ActualDivisorTail"
+    ],
+    "GeneralG47ActualSectorWeight": [
+      "GeneralG29ActualDenominator",
+      "GeneralG46ActualCancellationMoment"
+    ],
+    "GeneralG48FinitePartition": [
+      "GeneralG24WordBox",
+      "GeneralG47ActualSectorWeight"
+    ],
+    "GeneralG49ActualSectorEnvelope": [
+      "GeneralG47ActualSectorWeight"
+    ],
+    "GeneralG50IntegralWordCount": [
+      "GeneralG44ActualGcdBuckets"
+    ],
+    "GeneralG51DivisorProduct": [],
+    "GeneralG52UniformDivisor": [
+      "GeneralG51DivisorProduct"
+    ],
+    "GeneralG53CompositionCount": [
+      "GeneralG44ActualGcdBuckets"
+    ],
+    "GeneralG54ConcretePressureBounds": [
+      "GeneralG49ActualSectorEnvelope",
+      "GeneralG52UniformDivisor",
+      "GeneralG53CompositionCount"
+    ],
+    "GeneralG56CompositionLower": [
+      "GeneralG53CompositionCount"
+    ],
+    "GeneralG57LogComposition": [
+      "GeneralG25EntropyTangent",
+      "GeneralG56CompositionLower"
+    ],
+    "GeneralG58UniformGapDivisors": [
+      "GeneralG54ConcretePressureBounds"
+    ],
+    "GeneralG59NormalizedCancellation": [
+      "GeneralG45ActualDivisorTail",
+      "GeneralG57LogComposition",
+      "GeneralG58UniformGapDivisors"
+    ],
+    "GeneralG60ActualValuationTail": [
+      "GeneralG48FinitePartition",
+      "GeneralG58UniformGapDivisors"
+    ],
+    "GeneralG61ActualFluidLower": [
+      "GeneralG59NormalizedCancellation",
+      "GeneralG60ActualValuationTail"
+    ],
+    "GeneralG62InfinitePartition": [
+      "GeneralG31PartitionBounds",
+      "GeneralG61ActualFluidLower"
+    ],
+    "GeneralG63OffResonantGap": [
+      "GeneralG62InfinitePartition"
+    ],
+    "GeneralG64PositivePressureUpper": [
+      "GeneralG63OffResonantGap"
+    ],
+    "GeneralG65PositiveFluidLimit": [
+      "GeneralG64PositivePressureUpper"
+    ],
+    "GeneralG66PositivePressureLimit": [
+      "GeneralG65PositiveFluidLimit"
+    ],
+    "GeneralG67UniformGapLoss": [
+      "GeneralG66PositivePressureLimit"
+    ],
+    "GeneralG68WeightedDeletion": [
+      "GeneralG67UniformGapLoss"
+    ],
+    "GeneralG69AttractiveSector": [
+      "GeneralG68WeightedDeletion"
+    ],
+    "GeneralG70AttractiveVariational": [
+      "GeneralG30SectorPressure",
+      "GeneralG69AttractiveSector"
+    ],
+    "GeneralG71AttractiveLowerLimit": [
+      "GeneralG70AttractiveVariational"
+    ],
+    "GeneralG72AttractiveUniformUpper": [
+      "GeneralG71AttractiveLowerLimit"
+    ],
+    "GeneralG73AttractivePressureLimit": [
+      "GeneralG72AttractiveUniformUpper"
+    ],
+    "GeneralG74SurvivorWords": [
+      "GeneralG73AttractivePressureLimit"
+    ],
+    "GeneralG75SurvivorRotation": [
+      "GeneralG74SurvivorWords"
+    ],
+    "GeneralG76SurvivorRates": [
+      "GeneralG75SurvivorRotation"
+    ],
+    "GeneralG77SurvivorUpper": [
+      "GeneralG76SurvivorRates"
+    ],
+    "GeneralG78SurvivorPositiveLower": [
+      "GeneralG77SurvivorUpper"
+    ],
+    "GeneralG79SurvivorPressureLimit": [
+      "GeneralG78SurvivorPositiveLower"
+    ],
+    "GeneralG80SurvivorGapBudget": [
+      "GeneralG79SurvivorPressureLimit"
+    ],
+    "GeneralG81SurvivorPhaseResponse": [
+      "GeneralG80SurvivorGapBudget"
+    ],
+    "GeneralG82SurvivorConcentration": [
+      "GeneralG81SurvivorPhaseResponse"
+    ],
+    "GeneralG83SurvivorGibbsBridge": [
+      "GeneralG82SurvivorConcentration"
+    ],
+    "GeneralG84SurvivorActualTails": [
+      "GeneralG83SurvivorGibbsBridge"
+    ],
+    "GeneralG85SurvivorRestrictedChord": [
+      "GeneralG82SurvivorConcentration"
+    ],
+    "GeneralG86SurvivorRestrictedMass": [
+      "GeneralG83SurvivorGibbsBridge",
+      "GeneralG85SurvivorRestrictedChord"
+    ],
+    "GeneralG87SurvivorCoexistenceMargin": [
+      "GeneralG86SurvivorRestrictedMass"
+    ],
+    "GeneralG88SurvivorBucketMargin": [
+      "GeneralG87SurvivorCoexistenceMargin"
+    ],
+    "GeneralG89SurvivorRestrictedDivisors": [
+      "GeneralG88SurvivorBucketMargin"
+    ],
+    "GeneralG90SurvivorCoexistenceSuppression": [
+      "GeneralG89SurvivorRestrictedDivisors"
+    ],
+    "GeneralG91SurvivorPhasePartitions": [
+      "GeneralG84SurvivorActualTails",
+      "GeneralG90SurvivorCoexistenceSuppression"
+    ],
+    "GeneralG92SurvivorPhaseBrackets": [
+      "GeneralG91SurvivorPhasePartitions"
+    ],
+    "GeneralG93SurvivorBalancedField": [
+      "GeneralG92SurvivorPhaseBrackets"
+    ],
+    "GeneralG94SurvivorMovingCoexistence": [
+      "GeneralG93SurvivorBalancedField"
+    ],
+    "GeneralG95PhaseTilt": [
+      "GeneralG94SurvivorMovingCoexistence"
+    ],
+    "GeneralG96ArithmeticBlockSemigroup": [],
+    "GeneralG97ExactIntegerTrace": [
+      "GeneralG96ArithmeticBlockSemigroup"
+    ],
+    "GeneralG98IntegerEscape": [
+      "GeneralG97ExactIntegerTrace"
+    ],
+    "GeneralG99CorrelatedBlockRG": [
+      "GeneralG96ArithmeticBlockSemigroup"
+    ]
+  },
+  "status": "SOURCE_SELECTION_ONLY; fresh Lean audit required"
+}
