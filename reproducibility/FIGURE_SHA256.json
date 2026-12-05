@@ -1,5 +1,7 @@
 {
-  "README.md": "b54d321c012c0f3dad6fa431afa85c4d51792e49e15dd702ec4d7b31c2c97e97",
+  "README.md": "133488425b867066f603c3b57f108e40557b2b8529f9db14b11e65967c551918",
+  "arithmetic_transfer_checks.json": "e92017611dc9b4c1a6aecb33e588a730efe15f33303f85b4b6d21e224bf7861b",
+  "check_arithmetic_transfer.py": "6d389d15017d600c333c71439998c23ffa03f0f8d7a2797edead9e220b9a102f",
   "check_ness.py": "303154439d8d73b652bd4d150842235a84a6c740791d450ab0bfd82250de8d08",
   "figures/balanced_histogram.pdf": "5972d0100fc09a355d67700f3ac2883afa9f8c672603d1367f906f5c157ef720",
   "figures/centered_deletion.pdf": "bb36bf6bc4d20741077c8f5f33661482a8727ba5941eeee00ee3c4af25f7a86c",
@@ -34,5 +36,7 @@
   "make_figures.py": "d6b0dd5f2672d345b28f73772c6b35a2a5d6eab1f99d8a9ba98ce954761213a0",
   "ness_checks.json": "7f79447e16c520e194e4494d27adec8e02d382171bcb8ca3fb770eb364310a89",
   "requirements.txt": "4c40934e438ae009a1eb0b5a9322cce029fba6ca1af6e314c088c1957cee0c04",
-  "verify_figures.py": "590e07af7ced762f0fe5a6298fb391f87a898d511bfe9332706572bf2e4e163c"
+  "verify_figures.py": "590e07af7ced762f0fe5a6298fb391f87a898d511bfe9332706572bf2e4e163c",
+  "make_readme_figure.py": "888dc20312712561f3be1bff5a82741a3cc14c31a22fd4a13046a305f1ec4aa6",
+  "pressure-overview.svg": "b3905d957561c645076a229afc07562edab9da822509181bb53c22890d3a30cf"
 }

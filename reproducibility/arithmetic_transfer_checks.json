@@ -1,0 +1,15 @@
+{
+  "status": "PASS_EXACT_FINITE_REGRESSION",
+  "max_enumerated_horizon": 12,
+  "counts": {
+    "unrestricted_words": 68722,
+    "elementary_denominator_buckets": 110,
+    "periodic_root_count_sectors": 52,
+    "repetition_witnesses": 195,
+    "integer_guard_cases": 120012,
+    "cylinder_interval_checks": 74682,
+    "weighted_interval_checks": 288,
+    "intervals": 72
+  },
+  "scope": "Finite exact arithmetic checks only; no asymptotic or kernel certification."
+}

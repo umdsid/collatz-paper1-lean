@@ -1,0 +1,5 @@
+# Arithmetic transfer extension
+
+This extension adds five modules to the published Paper I baseline. The R31 R3 build and scoped 630-name kernel audit passed; see the archived audit evidence. Publication additionally checks the pinned dependency revisions. They cover the survivor numerator bound and positive divisible-numerator count, restricted-pressure squeeze and repeated fixed-point identities, odd-index cylinders and quotient discrepancy, first-failure cutoff, and weighted interval transfer and pressure-error bounds.
+
+The full primitive restriction theorem still requires the analytic retained-sector lower bound; the complete count of unrestricted rotations, actual interval cardinality identification and Matveev specialization remain analytical steps. Existing pressure results retain the explicit logarithmic-gap premise. The three new local annotations identify formal components, not an unconditional machine proof of the entire article. See the declaration index for exact hypotheses.

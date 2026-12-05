@@ -1,6 +1,6 @@
-# Paper I.10 — exact source correspondence
+# Paper I — exact source correspondence
 
-The following table is a source-level correspondence audit, not a new Lean run. R29 sources match the frozen ledger; R30 PASS refers to the latest pasted local terminal report; all five candidate source hashes match the packaged repair ledger. The paper-specific exact-name index is `DECLARATION_INDEX.csv`. The selected snapshot is dependency-closed at source level; no new kernel audit has yet been run. The integrated proofs in the historical source use different finite prefactors or explicit hypotheses from some printed formulations; do not infer proof of an explicit premise from an axiom audit.
+The R31 R3 report records a passing scoped audit of 146 modules and 630 named declarations. The publication gate additionally checks the actual pinned dependency checkouts. The paper-specific exact-name index is `DECLARATION_INDEX.csv`. Integrated proofs may use different finite prefactors or explicit hypotheses from printed formulations; an axiom audit does not discharge these premises.
 
 | Printed result | Lean module and declaration (relative to CollatzFormal) | Scope / residual bridge |
 |---|---|---|
@@ -36,4 +36,20 @@ Additional directly relevant roots include G107–G108 and G112–G114 (response
 Finite-horizon projective inconsistency, diagonal subsequential existence and the all-one shift-invariance obstruction, auxiliary Gibbs NESS construction and stationary entropy rate, coarse stationary flux aggregation and one-step irreversibility bound, Hatano–Sasa normalization and housekeeping decomposition, and the invariant probability obstruction on positive odd integers are analytical results, not new Lean certifications. G148 gives related adjoint normalization and G153 gives invariant-weight induction; neither is represented as a complete formal proof of these new integrated statements. Causal FDT still uses G154 only for the telescoping component.
 
 ## Local manuscript annotations
-See `LOCAL_PROOF_REFERENCES.md` and `LOCAL_PROOF_REFERENCES.json` for the proof-by-proof local references in I.10. The manuscript uses concise G-number and declaration locators; the index resolves those locators to exact files and fully qualified names.
+See `LOCAL_PROOF_REFERENCES.md` and `LOCAL_PROOF_REFERENCES.json` for the proof-by-proof local references in the manuscript. The manuscript uses concise G-number and declaration locators; the index resolves those locators to exact files and fully qualified names.
+
+## I.15 arithmetic refinements and integer transfer
+
+The three numbered results combine certified formal ingredients and analytical arguments; G155–G159 add 20 audited components.
+
+| Printed result | Formal ingredients | Analytical addition |
+|---|---|---|
+| Elementary numerator count | G07 `translation_injective_fixed_total`, G44 `actual_denominator_rotation`, G74 `survivor_rotation_exists` | Multiples count, uniform rate comparison, strict excess of elementary pressure bound |
+| Restricted pressure | G96 `compose_assoc`, G44 `actual_bucket_bound`, G74 `survivor_rotation_exists`, G76 `survivorFluid_maximizes` | Primitive fixed-composition count, fluid pressure preservation, repetition witness and frozen-pressure criterion |
+| Finite-interval Haar transfer | G12 `exact_cylinder`, G97 `trace_affine`, G80 `gap_budget_of_log_bound` | Exact interval discrepancy, polynomial first-failure guard (opposite-sign logarithmic form), weighted integer pressure and denominator concentration |
+
+The audited extension preserves the previous 141 modules and adds five modules. The analytical bridges remain explicitly identified.
+
+## R31 arithmetic extension
+
+See [the extension scope](R31_SCOPE.md) and [local references](LOCAL_PROOF_REFERENCES.md) for G155–G159. The audit certifies the named declarations, not every analytic argument used to assemble the manuscript theorems.

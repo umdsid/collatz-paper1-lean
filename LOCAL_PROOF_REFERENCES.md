@@ -1,6 +1,6 @@
 # Local manuscript proof references
 
-Each entry identifies actual declarations in the paper-specific source tree; the scope column distinguishes formal components from analytical assemblies. G-numbers identify unique file names.
+G-numbers identify source files. Formal component references are not claims that every analytical assembly is formalized.
 
 ## prop:semigroup
 
@@ -294,4 +294,49 @@ Formal counterparts: joint partition and normalized Gibbs law on actual survivor
 - `CollatzFormal/GeneralG83SurvivorGibbsBridge.lean`: `CollatzFormal.GeneralG83.survivor_joint_partition`
 - `CollatzFormal/GeneralG83SurvivorGibbsBridge.lean`: `CollatzFormal.GeneralG83.survivor_joint_pressure`
 - `CollatzFormal/GeneralG83SurvivorGibbsBridge.lean`: `CollatzFormal.GeneralG83.gibbs_full`
+
+## prop:elementarysector
+
+Analytical comparison bound from fixed-total numerator injection, cyclic denominator invariance and survivor rotation. R31 adds the named formal components below; integrated analytical counting/limit bridges retain their stated premises.
+
+- `CollatzFormal/GeneralG07TranslationInjective.lean`: `CollatzFormal.GeneralG07.translation_injective_fixed_total`
+- `CollatzFormal/GeneralG44ActualGcdBuckets.lean`: `CollatzFormal.GeneralG44.actual_denominator_rotation`
+- `CollatzFormal/GeneralG74SurvivorWords.lean`: `CollatzFormal.GeneralG74.survivor_rotation_exists`
+- `CollatzFormal/GeneralG155ElementarySector.lean`: `CollatzFormal.GeneralG155.numerator_bound`
+- `CollatzFormal/GeneralG155ElementarySector.lean`: `CollatzFormal.GeneralG155.survivor_numerator_bound`
+- `CollatzFormal/GeneralG155ElementarySector.lean`: `CollatzFormal.GeneralG155.survivor_bucket_count`
+- `CollatzFormal/GeneralG155ElementarySector.lean`: `CollatzFormal.GeneralG155.elementary_excess`
+
+## thm:restrictedpressure
+
+Analytical primitive restriction, repeated-history limit and frozen-pressure criterion; formal ingredients only. R31 adds the named formal components below; integrated analytical counting/limit bridges retain their stated premises.
+
+- `CollatzFormal/GeneralG96ArithmeticBlockSemigroup.lean`: `CollatzFormal.GeneralG96.compose_assoc`
+- `CollatzFormal/GeneralG44ActualGcdBuckets.lean`: `CollatzFormal.GeneralG44.actual_bucket_bound`
+- `CollatzFormal/GeneralG74SurvivorWords.lean`: `CollatzFormal.GeneralG74.survivor_rotation_exists`
+- `CollatzFormal/GeneralG76SurvivorRates.lean`: `CollatzFormal.GeneralG76.survivorFluid_maximizes`
+- `CollatzFormal/GeneralG156RestrictedPressure.lean`: `CollatzFormal.GeneralG156.repeat_length_total`
+- `CollatzFormal/GeneralG156RestrictedPressure.lean`: `CollatzFormal.GeneralG156.repeated_fixed_point`
+- `CollatzFormal/GeneralG156RestrictedPressure.lean`: `CollatzFormal.GeneralG156.retained_count`
+- `CollatzFormal/GeneralG156RestrictedPressure.lean`: `CollatzFormal.GeneralG156.half_root_decay`
+- `CollatzFormal/GeneralG156RestrictedPressure.lean`: `CollatzFormal.GeneralG156.restricted_fluid_limit`
+- `CollatzFormal/GeneralG156RestrictedPressure.lean`: `CollatzFormal.GeneralG156.repeated_rational_fixed_point`
+
+## thm:haartransfer
+
+Analytical finite-interval count, first-failure cutoff and Haar transfer; formal ingredients only. The opposite-sign logarithmic gap specialization uses Matveev analytically. R31 adds the named formal components below; integrated analytical counting/limit bridges retain their stated premises.
+
+- `CollatzFormal/GeneralG12ExactCylinders.lean`: `CollatzFormal.GeneralG12.exact_cylinder`
+- `CollatzFormal/GeneralG97ExactIntegerTrace.lean`: `CollatzFormal.GeneralG97.trace_affine`
+- `CollatzFormal/GeneralG80SurvivorGapBudget.lean`: `CollatzFormal.GeneralG80.gap_budget_of_log_bound`
+- `CollatzFormal/GeneralG157IntervalCylinder.lean`: `CollatzFormal.GeneralG157.odd_index_cylinder`
+- `CollatzFormal/GeneralG157IntervalCylinder.lean`: `CollatzFormal.GeneralG157.exact_odd_index_cylinder`
+- `CollatzFormal/GeneralG157IntervalCylinder.lean`: `CollatzFormal.GeneralG157.quotient_discrepancy`
+- `CollatzFormal/GeneralG158FirstFailure.lean`: `CollatzFormal.GeneralG158.word_add_translation`
+- `CollatzFormal/GeneralG158FirstFailure.lean`: `CollatzFormal.GeneralG158.word_den_total`
+- `CollatzFormal/GeneralG158FirstFailure.lean`: `CollatzFormal.GeneralG158.first_failure_bound`
+- `CollatzFormal/GeneralG158FirstFailure.lean`: `CollatzFormal.GeneralG158.cutoff_budget`
+- `CollatzFormal/GeneralG159HaarTransfer.lean`: `CollatzFormal.GeneralG159.weighted_transfer`
+- `CollatzFormal/GeneralG159HaarTransfer.lean`: `CollatzFormal.GeneralG159.pressure_error`
+- `CollatzFormal/GeneralG159HaarTransfer.lean`: `CollatzFormal.GeneralG159.transferred_pressure_limit`
 

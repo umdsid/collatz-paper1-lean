@@ -1,7 +1,7 @@
 {
   "status": "PASS",
-  "modules": 141,
-  "named_theorems": 610,
+  "modules": 146,
+  "named_theorems": 630,
   "axioms": {
     "CollatzFormal.GeneralG01.valuationTotal_append": [
       "propext"
@@ -1110,6 +1110,96 @@
       "propext"
     ],
     "CollatzFormal.GeneralG154.ground_energy_density": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG155.numerator_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG155.survivor_numerator_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG155.survivor_bucket_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG155.elementary_excess": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG156.repeat_length_total": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG156.repeated_fixed_point": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG156.retained_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG156.half_root_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG156.restricted_fluid_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG156.repeated_rational_fixed_point": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG157.odd_index_cylinder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG157.exact_odd_index_cylinder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG157.quotient_discrepancy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG158.word_add_translation": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG158.word_den_total": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG158.first_failure_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG158.cutoff_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG159.weighted_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG159.pressure_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG159.transferred_pressure_limit": [
       "Classical.choice",
       "Quot.sound",
       "propext"
@@ -2911,8 +3001,8 @@
       "propext"
     ]
   },
-  "source_ledger_sha256": "743c66196ac57d8d1cad204394a03c2ad8984cb070a063949df9331fc6afeac9",
-  "audit_index_sha256": "cacfd797629e225e51efc080f0256072da0123463ae244ad178210e448c10050",
+  "source_ledger_sha256": "f9828204d10ead603afe2f1a5e3d699ee6fe5809da4fc8aeb564a6ed926cfe8a",
+  "audit_index_sha256": "6a6b86710f716fbdb7f9f56e67d7ab8deedcd1856f1147bd163ed73280953f64",
   "configuration_sha256": {
     "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
     "lakefile.toml": "5081ae752a76e0257d4d688ff01d9bab0c55b150932fd3b7794d0a883b400fc9",

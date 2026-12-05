@@ -12,8 +12,16 @@ python3 make_figures.py --out regenerated
 
 The default output is `figures/`; use a separate directory to preserve the frozen release bytes. PDF hashes may vary with platform, fonts and library versions; compare CSV numbers with appropriate floating-point tolerances. Integer arithmetic, enumeration and gcds are exact. Gibbs weights, logarithms, bisection and plotted analytic curves use floating point; there is no random sampling. The survivor ensemble is not a sample of a single integer orbit. The finite numerical illustrations do not certify an asymptotic limit. `verify_figures.py` checks the frozen assets, not the Lean kernel.
 
-The full generator is also shipped with the manuscript source. A future public Lean repository includes this entire directory; it is not an extra Lean dependency.
+The full generator is also shipped with the manuscript source. The public Lean repository includes this entire directory; it is not an extra Lean dependency.
 
 `python3 check_ness.py` checks the actual finite prefix example, stationarity, adjoint and housekeeping path identities in rational arithmetic, and tests coarse entropy inequalities numerically. Frozen results are in `ness_checks.json`. The analytical NESS example remains in the manuscript; the standalone scalar plot was removed in I.9.
 
 Figures 10 and 13 use log-scaled occupied-bin probabilities and discrete return markers, respectively. To redraw only these figures from frozen CSVs in a copy of the figures directory, run `python3 make_figures.py --out figures --redraw-targeted`. The full generator independently recomputes both.
+
+## I.15 finite arithmetic checks
+
+`python3 check_arithmetic_transfer.py` reproduces the exact finite denominator-bucket, periodic-root, repeated-word, first-failure guard, cylinder-count and weighted-interval checks. The output is `arithmetic_transfer_checks.json`. No new figure is needed; these checks illustrate finite consequences and do not replace the manuscript proofs.
+
+## Repository overview
+
+Run `python3 make_readme_figure.py` to regenerate `pressure-overview.svg` directly from `figures/data/pressure.csv`. The 201 plotted finite-volume rows use horizon 16, beta 2. The limiting line is evaluated analytically. The overview is additional to the 13 manuscript figures.

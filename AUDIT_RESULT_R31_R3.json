@@ -1,0 +1,3007 @@
+{
+  "status": "PASS",
+  "modules": 146,
+  "named_theorems": 630,
+  "source_ledger_sha256": "f9828204d10ead603afe2f1a5e3d699ee6fe5809da4fc8aeb564a6ed926cfe8a",
+  "audit_index_sha256": "6a6b86710f716fbdb7f9f56e67d7ab8deedcd1856f1147bd163ed73280953f64",
+  "axioms": {
+    "CollatzFormal.GeneralG01.cyclic_translation_balance": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG01.translation_append": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG01.valuationTotal_append": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG02.denominator_separation_algebra": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG02.negative_occupation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG02.scaled_action": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG03.cost_increment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG03.entropy_chord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG03.entropy_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG04.chord_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG04.chord_le_max": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG04.chord_strict_interior": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG06.odd_power_factor_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG06.three_power_odd": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG06.translation_odd": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG06.two_power_even": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG07.translation_injective_fixed_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG08.bounded_affine_residue_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG08.bounded_multiple_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG08.deleted_suffix_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG09.all_one_gap": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG09.all_one_reduced_denominator": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG09.all_one_total": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG09.all_one_translation": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG10.guarded_affine": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG10.guarded_terminal_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG100.coarse_split_example": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG100.guarded_assoc": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG100.guarded_exact": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG100.precision_consumption": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG101.discount_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG101.normalized_intercept": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG101.signed_telescope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG101.switching_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG101.work_cocycle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG102.expanding_chord_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG102.expanding_mixture_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG102.fixedpoint_chord": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG103.nonreturn_escape": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG103.odd_bezout_pow": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG103.signed_defect_divisible": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG103.word_nonreturn_escape": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG103.zero_defect_return": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG104.actual_escape_partition_shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG104.escape_partition_shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG104.exponential_escape_margin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG104.real_escape_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG105.fluctuation_response": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG105.log_partition_response": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG105.mean_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG105.moment_derivative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG105.partition_derivative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG105.partition_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG106.covariance_symm": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG106.mean_add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG106.mean_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG106.mean_scale": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG106.susceptibility": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG106.variance_centered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG106.variance_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG107.actual_denominator_partition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG107.actual_denominator_susceptibility": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG107.actual_escape_moment_partition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG107.actual_escape_stability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG107.actual_escape_susceptibility": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG107.escape_log_response": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG108.actual_positive_crossover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG108.balanced_two_point_variance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG108.phase_probability_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG108.two_point_variance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG108.weighted_approximation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG109.cell_centered_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG109.cell_variance_decomp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG109.grouped_variance_decomp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG109.hidden_variance_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG11.cylinder_shift": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG11.guarded_shift": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG11.odd_shift": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG11.step_start_odd": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG11.two_power_square_mod_three": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG110.cell_curvature_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG110.cell_potential_curvature": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG110.cell_potential_response": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG110.zero_variance_constant_on_cell": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG111.cell_curvature_range": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG111.cell_variance_zero_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG111.log_potential_increment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG111.mean_constant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG111.mean_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG111.partition_shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG111.variance_about": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG111.variance_range_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG112.fourth_response": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG112.raw_three_response": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG112.raw_two_response": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG112.third_centered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG112.third_response": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG113.actual_tangent_log_response": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG113.actual_tangent_partition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG113.exponent_error_from_tangent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG113.tangent_equal_endpoints": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG113.upper_tail_tilt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG114.balanced_binder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG114.balanced_cumulants": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG114.balanced_escape_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG114.balanced_even_moments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG114.balanced_odd_moments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG114.balanced_tilt_weight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG114.covariance_rank_one_det": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG114.future_denominator_counterexample": [],
+    "CollatzFormal.GeneralG114.two_point_cross_covariance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG115.continuation_difference": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG115.continuation_num_den": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG115.continuation_preserves_distinction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG115.word_continuation_difference": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG116.actual_denominator_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG116.common_divisor_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG116.denominator_product": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG116.two_small_impossible": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG117.chain_spacing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG117.packing_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG117.packing_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG118.example_future_variance_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG118.future_nonconstant_of_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG118.future_range_monotone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG118.future_variance_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG119.count_at_most_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG119.log_packing_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG119.packing_exponent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG12.cancel_three_power": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG12.cylinder_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG12.cylinder_exists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG12.exact_cylinder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG120.affine_bucket_spacing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG120.bucket_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG120.bucket_spacing": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG120.equal_factor": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG121.linear_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG121.linear_packing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG121.single_per_bucket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG122.sum_fiber_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG122.uniform_fiber_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG122.unique_fiber_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG123.combined_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG123.linear_exponent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG123.log_divisor_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG124.grouped_entropy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG124.row_entropy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG124.weighted_fiber_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG125.middle_difference": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG125.reverse_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG125.reverse_spacing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG126.middle_exponent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG126.reverse_exponent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG126.suffix_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG126.suffix_term": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG127.stop_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG127.strict_fiber": [],
+    "CollatzFormal.GeneralG127.unique_reverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG128.diagonal_entropy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG128.marginal_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG128.mutual_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG129.code_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG129.log_code": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG129.prefix_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG13.cancel_unit_divisibility": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG13.gap_three_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG13.gap_two_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG13.three_power_one_plus_even": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG13.unit_power": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG130.cancel_unit": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG130.cancellation_displacement_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG130.displacement_identity": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG130.reduced_displacement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG131.gap_composition": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG131.prefix_transport": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG131.suffix_transport": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG131.transport_component": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG132.adjacent_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG132.shared_persists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG132.shared_translation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG133.precision_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG133.two_ended_cut": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG133.unique_middle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG134.displacement_bound": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG134.log_cancellation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG134.two_ended_code": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG135.affine_return_iff": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG135.normalized_update": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG135.unit_left_cancel": [],
+    "CollatzFormal.GeneralG136.clock_position_iff": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG136.clock_return_iff": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG136.orbit_update": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG137.collision_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG137.occupancy_square": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG138.return_response": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG138.weighted_return_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG139.nested_cancellation": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG139.no_short_return": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG139.return_visit_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG139.translation_limit": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG14.cyclic_common_divisor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG14.cyclic_gap": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG14.cyclic_gcd_invariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG14.nat_dvd_abs_gap": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG145.energy_balance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG145.field_work": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG145.ground_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG145.ground_unique_energy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG146.Z_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG146.actual_survivor_quench": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG146.exponential_quench": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG146.jarzynski_quench": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG147.compatibility_mass_le_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG147.forward_guarded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG147.reverse_guarded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG148.adjoint_flow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG148.adjoint_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG148.adjoint_normalized": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG148.crooks_one_step_crossmul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG149.final_path_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG149.growth_cancel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG149.growth_two_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG149.interaction_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG15.displacement_common_divisor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG15.suffix_recovery_from_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG150.budget_increment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG150.centered_prefix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG150.cost_dominates_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG150.numerator_sum_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG151.deleted_numerator_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG151.record_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG151.weighted_card": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG152.free_energy_excess": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG152.relativeEntropy_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG152.scalar_gibbs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG153.full_protocol_partition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG153.weightedLaw_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG154.ground_energy_density": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG154.resolved_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG154.response_telescopes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG155.elementary_excess": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG155.numerator_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG155.survivor_bucket_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG155.survivor_numerator_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG156.half_root_decay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG156.repeat_length_total": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG156.repeated_fixed_point": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG156.repeated_rational_fixed_point": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG156.restricted_fluid_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG156.retained_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG157.exact_odd_index_cylinder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG157.odd_index_cylinder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG157.quotient_discrepancy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG158.cutoff_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG158.first_failure_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG158.word_add_translation": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG158.word_den_total": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG159.pressure_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG159.transferred_pressure_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG159.weighted_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG16.centered_cut_nonpositive": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG16.finite_walk_max": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG16.suffix_centered_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG17.suffix_exponent_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG17.translation_envelope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG18.adaptive_crossing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG18.crossing_entropy_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG18.translation_below_divisor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG19.record_suffix_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG19.rotation_record_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG19.split_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG20.bucket_sum_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG20.exponential_bucket_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG20.record_card_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG21.positive_total_ge_length": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG21.rotate_append_cancellation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG21.valuation_le_total": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG22.actual_centered_max": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG22.actual_nonpositive_rotation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG22.actual_rotation_cut": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG22.actual_walk_closed": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG22.prefixTotal_before_seam": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG22.prefixTotal_full": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG22.prefixTotal_seam": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG22.prefixTotal_take": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG22.prefixTotal_zero": [],
+    "CollatzFormal.GeneralG23.actual_record_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG23.prefix_entropy_to_record_weight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG23.separated_record_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG24.finite_geometric_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG24.finite_geometric_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG24.fixed_total_full_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG24.fixed_total_weighted_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG24.wordBox_geometric_partition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG24.wordBox_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG25.entropy_chord_coefficient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG25.entropy_tangent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG25.unrestricted_entropy_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG26.per_record_exponential_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG26.record_bucket_aggregate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG26.weighted_prefix_exponent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG29.denominator_all_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG29.denominator_exact": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG29.denominator_le_gap": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG29.denominator_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG29.nonzero_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG30.frozen_slope_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG30.large_slope_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG30.sector_affine_max": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG31.ground_lower_unconditional": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG31.partition_ground_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG31.partition_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG31.positive_source_two_branches": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG35.logistic_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG35.logistic_weight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG35.two_sector_response": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG36.displacement_gcd_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG36.displacement_pressure_separation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG37.terminal_cylinder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG39.actual_selected_record": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG39.rotated_gap": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG39.select_translation_crossing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG39.translation_pos_of_nonempty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG40.actual_suffix_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG40.actual_translation_exp_envelope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG40.centered_prefix_real": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG40.exp_nat_log": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG40.suffix_prefix_real": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG41.actual_crossing_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG41.parent_slope_prefix_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG41.selected_record_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG42.integrated_per_divisor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG42.sum_fiber_cards": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG43.actual_per_divisor_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG43.actual_per_divisor_polynomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG43.deletionCoeff_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG43.deletionCoeff_le_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG43.divisorWords_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG43.entropy_nonnegative_interior": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG43.equal_length_total_all_one": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG43.equal_length_total_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG44.actual_bucket_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG44.actual_denominator_rotation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG44.cancellation_divisor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG44.fixedWords_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG44.fixed_gap_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG44.fixed_gap_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG44.gcdBucket_subset": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG45.actual_gcd_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG45.positive_divisor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG45.tail_covered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG46.actual_cancellation_moment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG46.fixed_gcd_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG47.actual_attractive_sector_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG47.actual_attractive_sector_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG47.actual_log_denominator": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG48.attractive_box_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG48.boxPartition_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG48.box_ground_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG49.actual_divisor_envelope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG49.actual_sector_envelope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG50.actual_integral_word_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG50.integralWords_subset": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG51.divisor_card_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG51.exponent_choices_le_pow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG51.large_prime_power_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG51.prime_power_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG51.small_prime_power_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG52.divisor_card_power_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG52.divisor_log_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG53.composition_diagonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG53.composition_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG53.composition_recurrence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG53.composition_split": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG53.fixedWords_card_choose": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG53.raiseHead_injective": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG54.actual_sector_explicit_envelope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG54.actual_sector_lower_choose": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG54.divisor_exp_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG56.actual_composition_lower_integer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG56.binWeight_adjacent": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG56.binWeight_decrease": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG56.binWeight_increase": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG56.binWeight_mode": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG56.binWeight_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG56.binomial_mode_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG57.actual_composition_log_bracket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG57.actual_log_composition_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG57.entropy_scale_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG57.fixedWords_card_pos_interior": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG58.fixedGap_add_upper": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG58.fixedGap_divisor_subextensive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG58.fixedGap_divisor_uniform_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG58.fixedGap_log_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG59.actual_composition_exp_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG59.cancellationError_exponential": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG59.interiorCoeff_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG59.interiorCoeff_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG59.interior_cancellation_exponential": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG59.log_linear_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG59.normalized_actual_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG59.prefactor_polynomial_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG60.actual_weighted_box_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG60.exp_nat_weight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG60.word_log_denominator_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG61.actual_good_fraction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG61.actual_positive_sector_good_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG61.actual_positive_sector_half_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG61.goodWords_card_partition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG62.actualBox_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG62.actualBox_le_full": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG62.actualBox_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG62.actualBox_tendsto_full": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG62.finite_subset_le_full": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG62.full_ground_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG62.full_le_of_box_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG62.sector_le_full": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG63.exp_gap_lower_half": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG63.exp_gap_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG63.fixedGap_exp_abs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG63.fixedGap_log_max_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG63.fixedGap_log_off_resonance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG63.fixedGap_real_abs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG64.actualBox_positive_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG64.full_positive_log_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG64.full_positive_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG64.geom_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG64.geom_q_lt_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG65.eventual_positive_fluid_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG65.fluid_log_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG65.positive_fluid_finite_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG66.fluid_continuousAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG66.full_positive_pressure_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG66.geometricSlope_gt_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG66.geometric_entropy_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG66.interior_fluid_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG66.off_resonant_fluid_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG66.roundedSlope_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG66.roundedSlope_tendsto": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG67.gapLoss_nonnegative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG67.gapLoss_off_resonance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG67.gapLoss_subextensive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG68.weighted_per_divisor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG69.actual_high_slope_sector": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG69.canonical_cancellation_endpoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG70.attractiveRates_bounded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG70.attractive_fluid_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG70.attractive_ground_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG70.beta_split_constant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG70.entropy_geometric_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG70.geometricSlope_log_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG70.geometricSlope_sub_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG70.ordinary_cancellation_rate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG70.resonance_small_geom": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG70.small_beta_weighted_rate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG71.attractive_fluid_finite_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG71.attractive_ground_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG71.attractive_interior_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG71.attractive_lower_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG72.attractive_bounded_slope_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG72.attractive_equal_sector_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG72.attractive_sector_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG72.sector_prefactor_subextensive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG72.slope_scale": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG73.attractive_upper_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG73.box_sector_tail_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG73.full_attractive_pressure_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG73.sector_below_length_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG74.admissible_total_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG74.all_one_prefix": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG74.log_three_le_two_log_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG74.survivorSector_le_partition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG74.survivorSector_le_sector": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG74.survivorSector_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG74.survivorSector_zero_of_inadmissible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG74.survivorWords_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG74.survivor_ground_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG74.survivor_rotation_exists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG74.survivor_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG75.rotation_log_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG75.rotation_weight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG75.scaled_survivor_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG75.sector_le_scaled_survivor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG75.survivor_ground_pressure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG75.survivor_rotation_partition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG76.log_ratio_antitone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG76.resonanceSlope_gt_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG76.resonanceSlope_scale": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG76.survivorFluid_above_ground": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG76.survivorFluid_explicit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG76.survivorFluid_maximizes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG76.survivorFreeze_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG76.survivorSlope_admissible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG76.survivor_attractive_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG76.survivor_fluid_le_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG76.survivor_freeze_above": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG76.survivor_freeze_below": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG76.survivor_ground_le_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG76.survivor_positive_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG77.admissible_attractive_sector_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG77.admissible_positive_sector_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG77.admissible_slope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG77.survivor_cancellation_endpoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG77.survivor_equal_sector_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG77.survivor_positive_upper_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG77.survivor_sector_upper_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG77.survivor_upper_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG77.survivor_upper_from_sectors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG78.eventual_survivor_positive_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG78.rounded_admissible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG78.survivor_off_resonant_scaled_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG78.survivor_positive_finite_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG78.survivor_positive_fluid_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG78.survivor_positive_scaled_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG79.survivor_attractive_finite_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG79.survivor_attractive_fluid_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG79.survivor_attractive_pressure_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG79.survivor_attractive_scaled_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG79.survivor_lower_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG79.survivor_positive_pressure_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG79.survivor_pressure_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG80.gap_budget_of_existing_input": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG80.gap_budget_of_log_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG80.log_bound_of_relative_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG80.survivor_pressure_limit_of_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG80.survivor_pressure_limit_of_log_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG80.survivor_pressure_limit_of_relative_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG80.survivor_sector_upper_from_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG81.coexistence_equal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG81.coexistence_field_increment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG81.fluid_branch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG81.fluid_field_increment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG81.freezingField_nonnegative": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG81.frozen_branch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG81.frozen_field_increment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG81.survivor_max_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG82.eventual_pressure_margin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG82.eventual_projected_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG82.jointPartition_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG82.joint_tilt_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG82.projected_gibbs_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG82.projected_partition_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG82.survivor_projected_tail_of_partition_bridge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG83.gibbs_full": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG83.gibbs_le_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG83.gibbs_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG83.state_weight_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG83.state_word_total": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG83.survivor_joint_partition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG83.survivor_joint_pressure": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG83.survivor_states_nonempty": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG84.actual_field_tail_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG84.actual_projected_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG84.fluid_denominator_lower_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG84.frozen_denominator_upper_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG85.actual_gap_correction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG85.bucket_chord_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG85.interior_bucket_away_from_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG85.interior_bucket_near_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG85.interior_bucket_uniform": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG85.interior_margin_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG86.actual_ground_partition_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG86.actual_restricted_bucket_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG86.actual_restricted_ground_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG86.actual_restricted_sector_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG86.restricted_sum_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG87.coexistence_margin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG87.entropy_small_near_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG87.freezingField_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG87.survivor_entropy_deletion_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG88.actual_bucket_from_margin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG89.restrictedBucket_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG89.restrictedWords_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG89.restricted_divisor_partition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG89.restricted_sector_admissible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG89.restricted_sector_from_margin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG89.survivor_fixed_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG90.actual_coexistence_suppression": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG90.actual_coexistence_suppression_of_relative_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG90.interiorStates_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG90.interior_partition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG91.complement_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG91.gibbs_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG91.high_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG91.low_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG91.other_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG91.phaseZ_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG91.phase_mass_decomp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG91.state_log_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG92.eventual_quarter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG92.fluid_phase_bracket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG92.frozen_phase_bracket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG93.actual_balanced_field_bracket": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG93.balance_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG93.balance_zero_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG93.phaseZ_continuous": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG94.actual_balanced_coexistence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG94.balanced_half_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG94.gibbs_shift_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG94.phaseZ_shift_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG94.uniform_moving_suppression": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG95.balance_strict_after": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG95.balanced_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG95.high_tilt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG95.low_tilt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG95.restricted_tilt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG96.compose_assoc": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG96.compose_unit_left": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG96.compose_unit_right": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG96.contracting_nondesc_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG96.rel_comp": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG96.word_append": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG96.word_den": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG96.word_num": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG97.safe_append": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG97.safe_trace": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG97.trace_affine": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG97.trace_append": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG97.trace_unique_endpoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG98.escape_equiv": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG98.exceptional_antitone": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG98.finite_cutoff_escape": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG98.surviving_word_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG99.counterexample_survivors": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG99.denominator_nonclosure": [
+      "propext"
+    ],
+    "CollatzFormal.GeneralG99.different_combined_laws": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG99.push_assoc": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG99.push_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollatzFormal.GeneralG99.same_marginals": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "scope": "Paper I scoped formal ingredients; explicit premises retained"
+}

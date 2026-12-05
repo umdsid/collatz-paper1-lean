@@ -1,8 +1,8 @@
 {
   "baseline_modules": 154,
   "baseline_named_theorems": 647,
-  "selected_modules": 141,
-  "selected_named_theorems": 610,
+  "selected_modules": 146,
+  "selected_named_theorems": 630,
   "roots": [
     "GeneralG01AffineWords",
     "GeneralG07TranslationInjective",
@@ -78,7 +78,12 @@
     "GeneralG96ArithmeticBlockSemigroup",
     "GeneralG97ExactIntegerTrace",
     "GeneralG98IntegerEscape",
-    "GeneralG99CorrelatedBlockRG"
+    "GeneralG99CorrelatedBlockRG",
+    "GeneralG155ElementarySector",
+    "GeneralG156RestrictedPressure",
+    "GeneralG157IntervalCylinder",
+    "GeneralG158FirstFailure",
+    "GeneralG159HaarTransfer"
   ],
   "additional_root_rationales": {
     "GeneralG35CenteredCoexistence": "finite crossover",
@@ -98,7 +103,12 @@
     "GeneralG138ReturnResponse": "finite prime-power response",
     "GeneralG139ReturnExclusion": "nested return constraints",
     "GeneralG150CenteredDeletion": "centered deletion cost",
-    "GeneralG151DeletionRecord": "deletion record injection"
+    "GeneralG151DeletionRecord": "deletion record injection",
+    "GeneralG155ElementarySector": "Actual survivor numerator count",
+    "GeneralG156RestrictedPressure": "Restricted pressure and rational fixed points",
+    "GeneralG157IntervalCylinder": "Odd index cylinders and discrepancy",
+    "GeneralG158FirstFailure": "First-failure cutoff",
+    "GeneralG159HaarTransfer": "Weighted transfer and pressure convergence"
   },
   "retained_sha256": {
     "GeneralG01AffineWords": "430dca9c78085cd95c5e9a2d5e2056583989e4a4268848f3a40fc2f240a23398",
@@ -241,7 +251,12 @@
     "GeneralG96ArithmeticBlockSemigroup": "57a287e983583b524c85fa088d4989a1a970c1ad56df36a5cb1252a804041aca",
     "GeneralG97ExactIntegerTrace": "c52b912bd3dac634d19a26cef7843d2ebd1193c896e4c4e0b6f1d17aa78cf01b",
     "GeneralG98IntegerEscape": "2fc4739d38f9b9a8c2e796f7a613a166076ec53c75edc3e94ccf8715e939dc8b",
-    "GeneralG99CorrelatedBlockRG": "ae87bfb7121f69496e5c4186746f4d75199794989703404ff0db5f92defc3abd"
+    "GeneralG99CorrelatedBlockRG": "ae87bfb7121f69496e5c4186746f4d75199794989703404ff0db5f92defc3abd",
+    "GeneralG155ElementarySector": "916396c56b1cadbbcaaf53d85301b2811ba3778a548c03f9d7c3de4041322f1c",
+    "GeneralG156RestrictedPressure": "275b374a5fd4617b3fc35491c9144052946c9bd5804747a6900c069b9fd844a6",
+    "GeneralG157IntervalCylinder": "1326f50a4b203da7638057e26b5bbcf5d125fd5b35484b4edc1bfe760f73d527",
+    "GeneralG158FirstFailure": "2fda5926fce6f69f9438949f533e77fe4c0706526b167f00e4a412c36dd12a3b",
+    "GeneralG159HaarTransfer": "affd842a83c7bfee0bdf665798fece68b3c175538dafaf8a271258c212a89285"
   },
   "omitted": {
     "GeneralG05TransferObstruction": {
@@ -720,7 +735,37 @@
     ],
     "GeneralG99CorrelatedBlockRG": [
       "GeneralG96ArithmeticBlockSemigroup"
+    ],
+    "GeneralG155ElementarySector": [
+      "GeneralG07TranslationInjective",
+      "GeneralG17SuffixEnvelope",
+      "GeneralG39SelectedDeletion",
+      "GeneralG75SurvivorRotation"
+    ],
+    "GeneralG156RestrictedPressure": [
+      "GeneralG79SurvivorPressureLimit",
+      "GeneralG96ArithmeticBlockSemigroup"
+    ],
+    "GeneralG157IntervalCylinder": [
+      "GeneralG12ExactCylinders"
+    ],
+    "GeneralG158FirstFailure": [
+      "GeneralG155ElementarySector",
+      "GeneralG97ExactIntegerTrace"
+    ],
+    "GeneralG159HaarTransfer": [
+      "GeneralG157IntervalCylinder",
+      "GeneralG158FirstFailure",
+      "GeneralG79SurvivorPressureLimit"
     ]
   },
-  "status": "SOURCE_SELECTION_ONLY; fresh Lean audit required"
+  "status": "R31_CANDIDATE; fresh scoped kernel audit required",
+  "extension_modules": [
+    "GeneralG155ElementarySector",
+    "GeneralG156RestrictedPressure",
+    "GeneralG157IntervalCylinder",
+    "GeneralG158FirstFailure",
+    "GeneralG159HaarTransfer"
+  ],
+  "extension_named_theorems": 20
 }
